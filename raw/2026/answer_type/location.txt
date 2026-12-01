@@ -1,0 +1,261 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# LOC_CITY
+Was ist die Hauptstadt von Australien?
+In welcher Stadt steht der Eiffelturm?
+Welche Stadt ist die größte in der Schweiz?
+In welcher Stadt wurde Mozart geboren?
+Was ist die Landeshauptstadt von Bayern?
+Welche Stadt nennt man die Stadt der Liebe?
+In welcher Stadt sitzt das Europäische Parlament?
+Welche Stadt ist die nördlichste Großstadt Deutschlands?
+In welcher Stadt fanden die Olympischen Spiele 2012 statt?
+Was ist die Hauptstadt von Kanada?
+In welcher Stadt steht das Kolosseum?
+Welche Stadt ist für ihre Kanäle und Gondeln bekannt?
+In welcher Stadt hat die Europäische Zentralbank ihren Sitz?
+Welche Stadt war die Hauptstadt der BRD vor der Wiedervereinigung?
+In welcher Stadt wurde Albert Einstein geboren?
+Welche Stadt ist die größte in Afrika?
+In welcher Stadt findet der Karneval mit dem Rosenmontagszug statt?
+Welche Stadt ist die Hauptstadt von Thüringen?
+In welcher Stadt steht die Frauenkirche, die 2005 wieder geweiht wurde?
+Welche Stadt hat die meisten Einwohner der Welt?
+In welcher Stadt hat Volkswagen seinen Hauptsitz?
+Welche Stadt nennt man das Tor zur Welt?
+In welcher Stadt liegt der Vatikan?
+Welche Städte liegen am Rhein?
+In welcher Stadt wurde die Unabhängigkeitserklärung der USA unterzeichnet?
+Was ist die Hauptstadt der Türkei?
+In welcher Stadt steht die Golden Gate Bridge?
+Welche Stadt in Deutschland hat die meisten Studenten?
+In welcher Stadt sitzt die UNO?
+Welche Stadt ist die Landeshauptstadt von Niedersachsen?
+In welcher Stadt starb Martin Luther?
+Welche Stadt ist für ihre Bratwürste und den Christkindlesmarkt bekannt?
+In welcher Stadt fand das Finale der Fußball-WM 2006 statt?
+Was ist die Hauptstadt von Norwegen?
+In welcher Stadt steht der Burj Khalifa?
+Welche Stadt ist die älteste in Deutschland?
+In welcher Stadt hat Bayer seinen Hauptsitz?
+Welche Stadt liegt an der Mündung der Elbe in die Nordsee?
+In welcher Stadt wurde Ludwig van Beethoven geboren?
+Was ist die Hauptstadt von Brasilien?
+In welcher Stadt steht der Schiefe Turm?
+Welche Stadt nennt man die Königin der Hanse?
+In welcher Stadt findet die Berlinale statt?
+Welche Stadt ist die Hauptstadt von Mecklenburg-Vorpommern?
+In welcher Stadt hat das Bundesverfassungsgericht seinen Sitz?
+Welche Stadt wird als Elbflorenz bezeichnet?
+In welcher Stadt wurde der Westfälische Frieden geschlossen?
+Was ist die Hauptstadt von Südkorea?
+In welcher Stadt steht die Hagia Sophia?
+Nenne die größte Stadt in Österreich nach Wien.
+
+# LOC_COUNTRY
+Welches Land hat die größte Fläche der Welt?
+In welchem Land liegt Machu Picchu?
+Welches Land grenzt an die meisten anderen Länder?
+Aus welchem Land kommt Sushi?
+In welchem Land steht die Chinesische Mauer?
+Welche Länder grenzen an Deutschland?
+Welches Land ist das kleinste der Welt?
+In welchem Land wurde Pizza erfunden?
+Welches Land hat die meisten Fußball-Weltmeistertitel?
+In welchem Land liegen die Pyramiden von Gizeh?
+Welches Land ist bekannt für Tulpen und Windmühlen?
+Welche Länder gehören zu Skandinavien?
+In welchem Land liegt der Kilimandscharo?
+Welches Land produziert den meisten Kaffee?
+Aus welchem Land stammt IKEA?
+Welches Land hat als erstes Frauen das Wahlrecht gegeben?
+In welchem Land spricht man Portugiesisch und tanzt Samba?
+Welche Länder sind Mitglied der Europäischen Union?
+Welches Land hat die höchste Lebenserwartung?
+In welchem Land befindet sich Angkor Wat?
+Welches Land hat die meisten Inseln?
+Aus welchem Land kommt der Tango?
+Welches Land hat einen Drachen auf der Flagge?
+In welchem Land liegt Timbuktu?
+Welches Land hat 2016 für den Brexit gestimmt?
+Welche Länder bilden die Benelux-Staaten?
+In welchem Land wurde der Buddhismus begründet?
+Welches Land hat die meisten Atomkraftwerke?
+In welchem Land liegt die Stadt Marrakesch?
+Welches Land ist der größte Exporteur von Autos?
+Aus welchem Land kommt Nokia?
+Welches Land liegt zwischen Spanien und Frankreich in den Pyrenäen?
+Welche Länder liegen am Äquator?
+In welchem Land wurde die Demokratie erfunden?
+Welches Land hat eine weiße Flagge mit rotem Kreuz?
+In welchem Land liegt das Tote Meer?
+Welches Land hat die meisten Einwohner in Afrika?
+Welche Länder grenzen an die Schweiz?
+Aus welchem Land kommt K-Pop?
+Welches Land hat die höchste Bevölkerungsdichte?
+In welchem Land wurde das Rote Kreuz gegründet?
+Welches Land war früher als Persien bekannt?
+In welchem Land liegt die Atacama-Wüste?
+Welches Land ist Weltmeister im Bierkonsum pro Kopf?
+Welche Länder gehörten zur Sowjetunion?
+In welchem Land steht das Taj Mahal?
+Welches Land hat als erstes die Ehe für alle eingeführt?
+Aus welchem Land kommt Lego?
+Welches Land hat die längste Küste der Welt?
+Nenne ein Land, in dem man auf der linken Straßenseite fährt.
+
+# LOC_MOUNTAIN
+Welcher Berg ist der höchste der Welt?
+Welcher Berg ist der höchste in Deutschland?
+Welches Gebirge trennt Europa von Asien?
+Welcher Vulkan zerstörte Pompeji?
+Welcher Berg ist der höchste in Afrika?
+Welches Gebirge liegt in Sachsen an der Grenze zu Tschechien?
+Welcher Berg ist das Wahrzeichen der Schweiz?
+Welcher Berg ist der höchste im Harz?
+Welches Gebirge erstreckt sich an der Westküste Südamerikas?
+Welcher Vulkan ist der aktivste in Europa?
+Welcher Berg ist der höchste in Österreich?
+Welches Gebirge liegt zwischen Frankreich und Spanien?
+Welcher Berg ist der höchste in den Alpen?
+Welche Berge besteigt man in Nepal?
+Welcher Berg ist der heilige Berg Japans?
+Welches Mittelgebirge liegt in Baden-Württemberg?
+Welcher Berg ist der höchste in Nordamerika?
+Welcher Vulkan brach 2010 auf Island aus und legte den Flugverkehr lahm?
+Welches Gebirge liegt in Nordafrika?
+Welcher Berg ist der höchste in Sachsen?
+Welche Berge gehören zu den Seven Summits?
+Welcher Berg in Kapstadt ist oben flach?
+Welches Gebirge durchzieht Italien?
+Welcher Berg gilt als der gefährlichste der Welt?
+Welcher Berg ist der höchste in der Sächsischen Schweiz?
+Welches Gebirge liegt an der Grenze zwischen Polen und der Slowakei?
+Welcher Berg ist der höchste in Australien?
+Welcher Vulkan liegt bei Neapel?
+Welches Gebirge ist das älteste der Welt?
+Welcher Berg ist der höchste im Schwarzwald?
+Welches Gebirge liegt im Westen der USA?
+Welcher Berg ist der höchste in Großbritannien?
+Welche Berge liegen in der Antarktis?
+Welchen Achttausender bestieg Reinhold Messner 1978 ohne Flaschensauerstoff?
+Welches Gebirge liegt in Thüringen?
+Welcher Berg ist der höchste in Südamerika?
+Welcher Berg in der Türkei soll die Arche Noah getragen haben?
+Welches Gebirge trennt Indien von Tibet?
+Welcher Vulkan steht auf Sizilien?
+Welcher Berg ist der höchste in Bayern nach der Zugspitze?
+Welche Gipfel gibt es in den Dolomiten?
+Welcher Berg ist der bekannteste im Berner Oberland?
+Welches Gebirge liegt in Rumänien?
+Welcher Berg ist der höchste in Europa außerhalb des Kaukasus?
+Welcher Hügel in Rom ist der bekannteste?
+Welcher Berg ist der höchste in Hessen?
+Welcher Vulkan auf Hawaii ist der größte?
+Welches Gebirge liegt in Norwegen?
+Auf welchen Berg fährt die Brockenbahn?
+Nenne einen Berg in den Alpen, der über 4000 Meter hoch ist.
+
+# LOC_OTHER
+Wo liegt der Bodensee?
+Wo befindet sich das Brandenburger Tor?
+Welcher Fluss fließt durch Dresden?
+Wo ist das größte Korallenriff der Welt?
+Welche Insel ist die größte Deutschlands?
+Wo liegt die Wüste Gobi?
+Welcher Fluss ist der längste der Welt?
+Wo befindet sich der Hauptsitz der NATO?
+Welcher See ist der tiefste der Welt?
+Wo liegt der Grand Canyon?
+In welchem Stadion spielt der FC Bayern München?
+Welches Meer liegt zwischen Europa und Afrika?
+Wo befindet sich die Internationale Raumstation?
+Welcher Ozean ist der größte?
+Wo steht das Schloss Neuschwanstein?
+Welcher Kontinent ist der kleinste?
+Wo kann man in Deutschland Wattwandern?
+Welche Insel gehört zu Dänemark, liegt aber in Nordamerika?
+Wo liegt der Nordpol?
+Welcher Wasserfall ist der höchste der Welt?
+Wo befindet sich die Sixtinische Kapelle?
+Welcher Fluss mündet in Hamburg in die Nordsee?
+Wo liegt die Insel Sylt?
+Welche Wüste ist die größte der Welt?
+In welchem Museum hängt die Mona Lisa?
+Wo befindet sich der tiefste Punkt der Erde?
+Welche Halbinsel liegt im Norden Europas?
+Wo ist der Checkpoint Charlie?
+Welcher Kanal verbindet den Atlantik mit dem Pazifik?
+Wo liegt die Lüneburger Heide?
+Welcher Flughafen ist der größte in Deutschland?
+Wo findet man die Osterinseln?
+Welcher Platz ist der zentrale Platz in Moskau?
+Wo liegt das Tal der Könige?
+Welcher Bahnhof ist der größte in Europa?
+Wo befindet sich das Silicon Valley?
+Welche Inselgruppe gehört zu Ecuador und ist für Schildkröten bekannt?
+Wo ist der Zoo mit den meisten Tierarten?
+Welcher Fluss bildet die Grenze zwischen Deutschland und Polen?
+Wo liegt die Straße von Gibraltar?
+In welcher Halle findet das Konzert der Wiener Philharmoniker an Neujahr statt?
+Wo befindet sich der Hafen mit dem größten Umschlag in Europa?
+Welche Insel liegt vor der Küste von Afrika und ist für Lemuren bekannt?
+Wo ist der Mittelpunkt Deutschlands?
+Welcher Park ist der größte in New York?
+Wo liegt der Teutoburger Wald?
+Welche Brücke verbindet Dänemark mit Schweden?
+Wo befindet sich das Grab von Tutanchamun?
+Welcher Kontinent ist am dünnsten besiedelt?
+Nenne einen Ort, an dem man in Berlin gut spazieren gehen kann.
+
+# LOC_STATE
+In welchem Bundesland liegt Heidelberg?
+Welches Bundesland ist das kleinste in Deutschland?
+In welchem US-Bundesstaat liegt Las Vegas?
+Welches Bundesland hat die meisten Einwohner?
+In welchem Bundesland liegt die Insel Rügen?
+Welcher Kanton ist der größte in der Schweiz?
+In welchem Bundesland ist Magdeburg die Hauptstadt?
+Welches Bundesland grenzt an Dänemark?
+In welchem US-Bundesstaat liegt Hollywood?
+Welches österreichische Bundesland ist das größte?
+In welchem Bundesland liegt der Nürburgring?
+Welche Bundesländer gehören zu Ostdeutschland?
+In welchem Bundesland liegt Wolfsburg?
+Welcher US-Bundesstaat ist der größte?
+In welchem Bundesland ist das Ruhrgebiet?
+Welches Bundesland hat keinen Zugang zum Meer und grenzt an Tschechien und Polen?
+In welchem Kanton liegt Zürich?
+Welche Bundesländer sind Stadtstaaten?
+In welchem Bundesland liegt der Harz größtenteils?
+Welcher US-Bundesstaat ist eine Inselgruppe im Pazifik?
+In welchem Bundesland liegt Weimar?
+Welches Bundesland hat die Landeshauptstadt Saarbrücken?
+In welchem Bundesland liegt der Chiemsee?
+Welcher indische Bundesstaat ist der bevölkerungsreichste?
+In welchem österreichischen Bundesland liegt Salzburg?
+Welches Bundesland hat die meisten Kühe?
+In welchem Bundesland liegt die Wartburg?
+Welcher US-Bundesstaat hat die meisten Einwohner?
+In welchem Bundesland ist das Wattenmeer am größten?
+Welches Bundesland hat als erstes das Rauchverbot in Kneipen eingeführt?
+In welchem Bundesland liegt Trier?
+Welcher Kanton ist zweisprachig mit Deutsch und Französisch?
+In welchem Bundesland liegt Görlitz?
+Welche Bundesländer grenzen an Bayern?
+In welchem US-Bundesstaat liegt Seattle?
+Welches Bundesland ist für den Spreewald bekannt?
+In welchem Bundesland liegt der Schwarzwald?
+Welcher australische Bundesstaat hat Sydney als Hauptstadt?
+In welchem Bundesland liegt Bremerhaven?
+Welches Bundesland hat die niedrigste Arbeitslosenquote?
+In welchem Bundesland lag der Wahlkreis von Angela Merkel?
+In welcher kanadischen Provinz spricht man überwiegend Französisch?
+In welchem Bundesland liegt Kassel?
+Welches Bundesland hat die meisten Weinberge?
+In welchem US-Bundesstaat liegt die Stadt Detroit?
+Welche Bundesländer haben Zugang zur Ostsee?
+In welchem Bundesland liegt die Mosel?
+Welcher mexikanische Bundesstaat liegt auf der Halbinsel Yucatán?
+In welchem Bundesland liegt Potsdam?
+Nenne ein Bundesland, das an Frankreich grenzt.

@@ -1,0 +1,249 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# DES_DEFINITION
+Was versteht man unter Inflation?
+Was bedeutet der Begriff Nachhaltigkeit?
+Wie ist ein Algorithmus definiert?
+Was ist die Definition von Demokratie?
+Was bedeutet Photosynthese?
+Was versteht man unter einem Ehrenamt?
+Was ist mit dem Begriff Gentrifizierung gemeint?
+Wie lautet die Definition einer Primzahl?
+Was bedeutet das Wort Resilienz?
+Was versteht man unter Quantenverschränkung?
+Was ist ein Oxymoron?
+Wie definiert man Energie in der Physik?
+Was bedeutet der Begriff Föderalismus?
+Was heißt Inklusion in der Pädagogik?
+Was versteht man unter einem Monopol?
+Was ist die Bedeutung von Schadenfreude?
+Wie wird Zivilcourage definiert?
+Was bedeutet Rekursion in der Informatik?
+Was versteht man unter dem Begriff Klimaneutralität?
+Was ist eine Hypothek?
+Was bedeutet Homöopathie?
+Wie lautet die Definition von Bruttoinlandsprodukt?
+Was versteht man unter einer Metapher?
+Was ist mit dem Begriff Work-Life-Balance gemeint?
+Was bedeutet Gemütlichkeit?
+Wie definiert man eine Pandemie?
+Was versteht man unter Datenschutz?
+Was heißt Subsidiarität?
+Was ist die Definition von Kultur?
+Was bedeutet das Fremdwort ambivalent?
+Was versteht man unter einem Blockchain-System?
+Was ist eine Allegorie?
+Wie ist der Begriff Fake News definiert?
+Was bedeutet Ironie?
+Was versteht man unter maschinellem Lernen?
+Was ist eine Tautologie?
+Was bedeutet der Begriff Wertschöpfung?
+Was versteht man unter Gewaltenteilung?
+Was heißt eigentlich Fernweh?
+Was ist die Definition einer Ellipse in der Mathematik?
+Was bedeutet Biodiversität?
+Was versteht man unter einer Rezession?
+Erklär mir den Begriff Kognitive Dissonanz.
+Was bedeutet das Wort Heimat?
+Was ist unter Lobbyismus zu verstehen?
+Was bedeutet der Fachbegriff Osmose?
+Was ist ein Paradoxon?
+Was versteht man unter einem Tarifvertrag?
+Was bedeutet Schwarmintelligenz?
+Was ist mit dem Begriff Ostalgie gemeint?
+Wie definiert man Intelligenz?
+Was bedeutet der Begriff Prokrastination?
+Was versteht man unter einer Satire?
+Was ist die Definition von Entropie?
+Was bedeutet Kurzarbeit?
+Was versteht man unter Mobbing?
+Gib mir eine Definition für Globalisierung.
+Was heißt Synästhesie?
+Was bedeutet der Begriff Sozialstaat?
+Was versteht man unter dem Begriff Ehegattensplitting?
+
+# DES_DESCRIPTION
+Was ist ein Didgeridoo?
+Was ist Matcha?
+Was ist ein Wombat?
+Wie sieht ein Okapi aus?
+Was ist eine Brezel?
+Was ist der Kölner Dom?
+Was ist Kimchi?
+Was ist ein Raspberry Pi?
+Was ist das Brandenburger Tor?
+Was ist eine Wärmepumpe?
+Was ist ein Axolotl?
+Was ist Glühwein?
+Was ist die Elbphilharmonie?
+Was ist ein Tamagotchi?
+Wie kann man einen Schwarzwälder Kirschkuchen beschreiben?
+Was ist ein E-Scooter?
+Was ist Kombucha?
+Was ist der Spreewald?
+Was ist ein Schrebergarten?
+Was ist eine Lederhose?
+Was ist ein Bonsai?
+Was sind Spätzle?
+Was ist eine Kuckucksuhr?
+Was ist der Bundesrat?
+Was ist eine Smartwatch?
+Was ist ein Narwal?
+Was ist Tofu?
+Was ist das Oktoberfest?
+Was ist eine Mondfinsternis?
+Was ist ein Zeppelin?
+Wie sieht die Zugspitze aus?
+Was ist Sauerkraut?
+Was ist ein Podcast?
+Was ist der Rhein?
+Was ist ein Hackathon?
+Was ist ein Weihnachtsmarkt?
+Was ist eine Jurte?
+Was ist der Tiergarten in Berlin?
+Was ist ein Theremin?
+Was ist Bubble Tea?
+Was ist ein Schachbrett?
+Was ist ein Flohmarkt?
+Was ist eine Hängebrücke?
+Was ist die Wikipedia?
+Was ist Marzipan?
+Wie sieht ein Pangolin aus?
+Was ist ein Gletscher?
+Was ist das Bauhaus?
+Was ist eine Drohne?
+Was ist eine Pinakothek?
+Beschreib mir ein Faultier.
+Was ist ein Strandkorb?
+Was ist der Bodensee?
+Was ist ein Lebkuchen?
+Was ist ein Planetarium?
+Was ist eine Moschee?
+Was ist ein QR-Code?
+Was ist Dresdner Christstollen?
+Was ist die Semperoper?
+Was ist ein Eichhörnchen?
+
+# DES_MANNER
+Wie funktioniert ein Elektroauto?
+Wie backt man ein Sauerteigbrot?
+Wie entsteht ein Regenbogen?
+Wie wird Bier gebraut?
+Wie funktioniert eine Briefwahl?
+Wie kann man einen Reifen wechseln?
+Wie lernt man am besten eine neue Sprache?
+Wie funktioniert die Photosynthese?
+Wie meldet man ein Gewerbe an?
+Wie entsteht ein Gewitter?
+Wie funktioniert ein Kühlschrank?
+Wie bindet man eine Krawatte?
+Wie wird der Bundeskanzler gewählt?
+Wie funktioniert ein neuronales Netz?
+Wie macht man eine Steuererklärung?
+Wie entstehen Erdbeben?
+Wie pflanzt man Tomaten richtig ein?
+Wie funktioniert eine Solaranlage?
+Wie beantragt man einen Reisepass?
+Wie wird Käse hergestellt?
+Wie funktioniert das Immunsystem?
+Wie spielt man Schach?
+Wie kündigt man einen Mietvertrag?
+Wie funktioniert Bluetooth?
+Wie entsteht Ebbe und Flut?
+Wie kocht man ein perfektes Frühstücksei?
+Wie funktioniert die Rentenversicherung in Deutschland?
+Wie trainiert man für einen Marathon?
+Wie wird Papier hergestellt?
+Wie funktioniert ein Flugzeugtriebwerk?
+Wie kann man Strom sparen?
+Wie entsteht ein Tsunami?
+Wie funktioniert eine Impfung?
+Wie richtet man ein WLAN ein?
+Wie wird Schokolade gemacht?
+Wie funktioniert ein Kernkraftwerk?
+Wie kann man einen Wasserhahn reparieren?
+Wie entstehen Wolken?
+Wie läuft eine Bewerbung bei einer Behörde ab?
+Wie funktioniert die Blutgerinnung?
+Wie überwintern Igel?
+Wie funktioniert ein Navigationsgerät?
+Wie wechselt man die Krankenkasse?
+Wie wird Glas hergestellt?
+Wie funktioniert die Börse?
+Wie lernt man Fahrradfahren?
+Wie funktioniert ein Sprachassistent?
+Wie entsteht Bernstein?
+Wie gründet man einen Verein?
+Wie funktioniert eine Kaffeemaschine?
+Erklär mir, wie ein 3D-Drucker arbeitet.
+Wie entsteht Karies?
+Wie wird Wein gekeltert?
+Wie funktioniert ein Fahrstuhl?
+Wie macht man Erste Hilfe bei einem Herzstillstand?
+Wie verschlüsselt man eine E-Mail?
+Wie funktioniert das Wahlsystem in der Schweiz?
+Wie entstehen Polarlichter?
+Wie räumt man eine Festplatte auf?
+Wie bekommt man einen Bibliotheksausweis?
+
+# DES_REASON
+Warum ist der Himmel blau?
+Warum fallen im Herbst die Blätter von den Bäumen?
+Weshalb gibt es Schaltjahre?
+Warum ist das Meer salzig?
+Aus welchem Grund wurde die Berliner Mauer gebaut?
+Warum gähnen Menschen?
+Wieso steigen die Mietpreise in Großstädten?
+Warum schnurren Katzen?
+Weshalb ist die Banane krumm?
+Warum ist die Titanic gesunken?
+Warum brauchen Pflanzen Licht?
+Wieso gibt es Zeitzonen?
+Warum hat Großbritannien die EU verlassen?
+Weshalb bekommt man Muskelkater?
+Warum ist Gold so wertvoll?
+Wieso schmilzt das Eis an den Polen?
+Warum stellen wir die Uhr auf Sommerzeit um?
+Aus welchen Gründen ist der Euro eingeführt worden?
+Warum fliegen Zugvögel im Winter nach Süden?
+Weshalb bekommt man Schluckauf?
+Warum kam es zur Weltwirtschaftskrise 1929?
+Wieso ist Wasser nass?
+Warum trinken Menschen Kaffee?
+Weshalb gibt es in Deutschland eine Schulpflicht?
+Warum haben Zebras Streifen?
+Wieso wurde das Atomkraftwerk Tschernobyl zur Katastrophe?
+Warum wird Benzin immer teurer?
+Weshalb rosten Metalle?
+Warum leuchten Glühwürmchen?
+Wieso hat der Mond verschiedene Phasen?
+Warum gibt es Inflation?
+Weshalb ist Rauchen ungesund?
+Warum ist der Mars rot?
+Wieso hat Deutschland den Atomausstieg beschlossen?
+Warum bekommen Menschen graue Haare?
+Weshalb sind Bienen wichtig für die Landwirtschaft?
+Warum ist die Erde rund?
+Wieso gibt es Ebbe und Flut?
+Warum schlafen wir?
+Weshalb trat Willy Brandt zurück?
+Warum ist der Schiefe Turm von Pisa schief?
+Wieso bekommt man Sonnenbrand?
+Warum ist Plastik schlecht für die Umwelt?
+Aus welchem Grund feiert man Ostern?
+Warum gibt es Erdbeben in Japan so häufig?
+Wieso sind die Dinosaurier ausgestorben?
+Warum sind Flamingos rosa?
+Weshalb wird Wasser beim Kochen zu Dampf?
+Warum fiel das Römische Reich?
+Wieso streiken die Lokführer?
+Warum kann ein Flugzeug fliegen?
+Weshalb haben Menschen Fingerabdrücke?
+Warum sollte man Antibiotika nicht zu oft nehmen?
+Wieso funktioniert ein Placebo?
+Warum hat Apple den Kopfhöreranschluss entfernt?
+Weshalb ist der Amazonas-Regenwald so wichtig?
+Warum weinen Menschen beim Zwiebelschneiden?
+Was ist der Grund für die hohe Arbeitslosigkeit in Südeuropa?
+Warum gibt es in Deutschland so viele Dialekte?
+Weshalb ist Schlaf für Kinder so wichtig?
