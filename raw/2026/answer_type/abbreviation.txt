@@ -1,0 +1,125 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# ABB_ABBREVIATION
+Wie lautet die Abkürzung für Bundesrepublik Deutschland?
+Wie kürzt man Gesellschaft mit beschränkter Haftung ab?
+Was ist die gängige Abkürzung für Künstliche Intelligenz im Englischen?
+Wie schreibt man "beziehungsweise" abgekürzt?
+Welche Abkürzung steht für Europäische Union?
+Wie lautet das Kürzel für Kilowattstunde?
+Wie kürzt man "unter anderem" ab?
+Was ist die Kurzform von Personenkraftwagen?
+Mit welchem Kürzel bezeichnet man die Deutsche Bahn?
+Wie lautet die Abkürzung für Allgemeine Geschäftsbedingungen?
+Was ist das Kürzel für den Bundesstaat Kalifornien?
+Wie kürzt man Doktor der Medizin ab?
+Wie lautet die übliche Abkürzung für Mehrwertsteuer?
+Welches Kürzel nutzt man für "mit freundlichen Grüßen" in Chats?
+Wie schreibt man Sankt in Städtenamen abgekürzt?
+Was ist die Abkürzung für Weltgesundheitsorganisation auf Englisch?
+Wie lautet das Währungskürzel für den Schweizer Franken?
+Wie kürzt man Aktiengesellschaft ab?
+Welche Abkürzung verwendet man für "ohne Gewähr"?
+Was ist das chemische Kürzel für Gold?
+Wie lautet die Abkürzung für Bürgerliches Gesetzbuch?
+Wie kürzt man Straße in Adressen ab?
+Was ist die Kurzform für Zweites Deutsches Fernsehen?
+Mit welchen Buchstaben kürzt man Vereinte Nationen ab?
+Wie lautet das Länderkürzel von Österreich?
+Was ist die Abkürzung für Hochschule für Technik und Wirtschaft?
+Wie kürzt man "siehe oben" ab?
+Welche Abkürzung hat die Nordatlantikvertrags-Organisation?
+Wie schreibt man Professor abgekürzt?
+Was ist das Kürzel für die Programmiersprache JavaScript in Dateinamen?
+Wie lautet die Abkürzung für Kraftfahrzeug?
+Was ist die gebräuchliche Abkürzung für Bundeskriminalamt?
+Wie kürzt man Februar im Kalender ab?
+Welche Abkürzung steht für das Grundgesetz?
+Wie lautet das Kürzel für Megabyte?
+Wie nennt man Deoxyribonukleinsäure abgekürzt?
+Wie kürzt man "im Auftrag" in Briefen ab?
+Wie kürzt man Industrie- und Handelskammer ab?
+Wie lautet die offizielle Abkürzung für Europäische Zentralbank?
+Mit welchem Kürzel kennzeichnet man Montag im Stundenplan?
+Was ist die kurze Schreibweise von "eingetragener Verein"?
+Wie kürzt man Telefonnummer ab?
+Welche Abkürzung hat der Allgemeine Deutsche Automobil-Club?
+Was ist die Abkürzung für Volkswagen?
+Wie schreibt man "ohne Weiteres" in Kurzform?
+Wie lautet das Kürzel für Kilometer pro Stunde?
+Was ist die Kurzform von Frequently Asked Questions?
+Wie kürzt man Magnetresonanztomographie ab?
+Welches Kürzel nutzt die Schweiz auf Autokennzeichen?
+Wie lautet die Abkürzung für Hypertext Markup Language?
+Kannst du mir sagen, wie man "Anmerkung des Autors" abkürzt?
+Sag mir die Abkürzung für Umsatzsteuer-Identifikationsnummer.
+Wie kürzt man Oberbürgermeister ab?
+Wie kürzt man Bundesministerium für Bildung und Forschung ab?
+Welche Abkürzung verwendet man für Paragraph in Gesetzestexten?
+Wie lautet die Abkürzung für Universal Serial Bus?
+Wie kürzt man "nach Christus" ab?
+Was ist das Kürzel für die Landeshauptstadt München auf Nummernschildern?
+Wie schreibt man "vor allem" abgekürzt?
+Was ist die Abkürzung für Kindertagesstätte?
+
+# ABB_EXPRESSION
+Wofür steht die Abkürzung DSGVO?
+Was bedeutet GmbH ausgeschrieben?
+Wofür steht KI?
+Was heißt die Abkürzung ÖPNV?
+Wie lautet die ausgeschriebene Form von BAföG?
+Wofür steht die Abkürzung LKW?
+Was bedeutet die Abkürzung PDF?
+Wofür stehen die Buchstaben NASA?
+Was heißt ESC in der Musik?
+Was ist die Langform von TÜV?
+Wofür steht DFB?
+Was bedeutet die Abkürzung WLAN?
+Was verbirgt sich hinter der Abkürzung ARD?
+Wofür steht CO2?
+Was heißt ICE bei der Bahn?
+Wofür steht das Kürzel GPS?
+Was bedeutet die Abkürzung UNESCO?
+Was heißt AfD ausgeschrieben?
+Wofür steht IBAN?
+Was bedeutet die Abkürzung LLM?
+Was ist mit SUV gemeint?
+Wofür stehen die Buchstaben SPD?
+Was heißt die Abkürzung BIP?
+Was bedeutet die Abkürzung ADHS?
+Wofür steht HTTP?
+Was ist die vollständige Bezeichnung von EZB?
+Wofür steht die Abkürzung u.A.w.g. auf Einladungen?
+Was bedeutet die Abkürzung CEO?
+Was heißt RIP auf Grabsteinen?
+Wofür steht SMS?
+Was bedeutet das Kürzel GEZ?
+Wofür steht die Abkürzung KfW?
+Wofür steht MINT bei Schulfächern?
+Was heißt die Abkürzung DIN?
+Wofür steht die Abkürzung API?
+Was bedeutet ETF bei Geldanlagen?
+Wofür steht das Kürzel FKK?
+Was bedeutet die Abkürzung ZOB?
+Wofür steht AOK?
+Was heißt die Abkürzung HIV?
+Wofür steht die Bezeichnung LED?
+Was bedeutet die Abkürzung NGO?
+Was heißt ausgeschrieben FAQ?
+Wofür steht EM im Fußball?
+Was bedeutet die Abkürzung VPN?
+Wofür steht die Abkürzung THW?
+Was heißt "z. Hd." in einem Brief?
+Wofür steht die Abkürzung PKW?
+Was bedeutet das Kürzel BMW?
+Wofür steht die Abkürzung ÖVP in Österreich?
+Was ist mit der Abkürzung SBB in der Schweiz gemeint?
+Was bedeutet KW im Kalender?
+Was heißt "lol" in Chatnachrichten?
+Wofür steht DAX an der Börse?
+Was bedeutet die Abkürzung OP im Krankenhaus?
+Wofür steht die Abkürzung RAM?
+Sag mir, wofür ARGE steht.
+Was ist die Bedeutung der Abkürzung MfG?
+Wofür steht IKEA?
+Was bedeutet die Abkürzung KiTa?

@@ -1,0 +1,209 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# HUM_GROUP
+Welche Band hat das Lied "Bohemian Rhapsody" veröffentlicht?
+Welche Firma hat das iPhone entwickelt?
+Welche Partei stellt den Bürgermeister von München?
+Welcher Fußballverein hat die meisten deutschen Meisterschaften gewonnen?
+Welche Organisation verleiht den Friedensnobelpreis?
+Welches Unternehmen betreibt die Suchmaschine Google?
+In welcher Band singt Campino?
+Welche Partei regierte die DDR?
+Welche Organisation kümmert sich weltweit um Flüchtlinge?
+Welcher Konzern besitzt die Marke Audi?
+Welche Fußballmannschaft gewann die Champions League 2013?
+Welche Hilfsorganisation hat einen roten Halbmond als Zeichen?
+Welche Band sang "99 Luftballons"?
+Welcher Verein spielt im Signal Iduna Park?
+Welche Firma stellt Windows her?
+Welches Orchester gilt als das beste in Deutschland?
+Welche Gruppe verübte in den Siebzigern Anschläge in Deutschland?
+Welche Partei wurde 1980 in Karlsruhe gegründet?
+Welche Organisation testet Produkte in Deutschland?
+Welche Fluggesellschaft ist die größte in Deutschland?
+Welche Band hat das Album "Mutter" aufgenommen?
+Welches Unternehmen hat ChatGPT entwickelt?
+Welche Gewerkschaft vertritt die Lokführer?
+Welche Organisation überwacht die Einhaltung der Menschenrechte weltweit?
+Welcher Fernsehsender zeigt die Tagesschau?
+Welche Bank ist die größte in Deutschland?
+Welche Boygroup war in den Neunzigern besonders erfolgreich?
+Welche Universität ist die älteste in Deutschland?
+Welche Umweltorganisation besetzt Ölplattformen?
+Welcher Chor ist in Leipzig weltberühmt?
+Welches Unternehmen baut den Airbus?
+Welche Mannschaft gewann die Fußball-WM 2022?
+Welche Partei regiert in Bayern seit Jahrzehnten?
+Welche Firma vertreibt Kaffee unter einem grünen Logo mit einer Meerjungfrau?
+Welche Organisation leitet den Weltfußball?
+Welcher Versandhändler wurde von Jeff Bezos gegründet?
+Welche Musikgruppe kam aus Schweden und gewann 1974 den Eurovision Song Contest?
+Welcher Verlag gibt den Spiegel heraus?
+Welcher Hackerverein wurde 1981 in Berlin gegründet?
+Welche Behörde ist für den Verfassungsschutz zuständig?
+Welche Gruppe von Staaten bildet die G7?
+Welche Familie regierte lange Zeit Österreich?
+Welcher Verein gewann 2024 die Bundesliga ohne Niederlage?
+Welche Firma stellt das Spiel Minecraft her?
+Welche Studentenbewegung protestierte 1968 in Deutschland?
+Welche Organisation schützt das Welterbe?
+Welche Band singt "Ein Kompliment"?
+Welches Team gewann die meisten Titel in der Formel 1?
+Welche Firma steht hinter dem Betriebssystem Android?
+Nenne eine Organisation, die sich für Tierschutz einsetzt.
+
+# HUM_INDIVIDUAL
+Wer hat die Relativitätstheorie entwickelt?
+Wer war der erste Bundeskanzler der Bundesrepublik?
+Wer hat das Telefon erfunden?
+Wer malte die Mona Lisa?
+Wer war die erste Frau im Weltall?
+Wer hat Facebook gegründet?
+Wer schrieb "Die Leiden des jungen Werthers"?
+Wer war der erste Mensch auf dem Mond?
+Wer komponierte die "Neunte Sinfonie"?
+Wer regierte Preußen als "Alter Fritz"?
+Wer erfand den Buchdruck mit beweglichen Lettern?
+Wer war Bundeskanzlerin von 2005 bis 2021?
+Wer entdeckte Amerika 1492?
+Wer hat das Auto mit Verbrennungsmotor erfunden?
+Wer spielte Harry Potter in den Filmen?
+Wer ist der Gründer von Microsoft?
+Wer schoss im WM-Finale 2014 das entscheidende Tor?
+Wer war der letzte deutsche Kaiser?
+Wer entdeckte das Penicillin?
+Wer schrieb das Kommunistische Manifest zusammen mit Friedrich Engels?
+Wer ist der aktuelle Papst?
+Wer hat die Glühbirne bekannt gemacht?
+Wer war der erste Präsident der USA?
+Wer schrieb "Der kleine Prinz"?
+Wer gewann 2023 den Ballon d'Or?
+Wer hat die Theorie der Evolution aufgestellt?
+Wer war Kapitän der Titanic?
+Wer erfand den ersten programmierbaren Computer in Deutschland?
+Wer singt das Lied "Shape of You"?
+Wer war der erste Mensch, der den Mount Everest bestieg?
+Wer hat den Nobelpreis für Physik 1903 zusammen mit ihrem Mann bekommen?
+Wer moderierte "Wetten, dass..?" am längsten?
+Wer gründete die Firma SpaceX?
+Wer war die Frau von Napoleon?
+Wer hat die Gravitation beschrieben, nachdem ihm ein Apfel auf den Kopf fiel?
+Wer führte die Reformation in Deutschland an?
+Wer war der erste Bundespräsident?
+Wer erzählte den Brüdern Grimm viele ihrer Märchen?
+Wer schrieb die Musik für "Der König der Löwen"?
+Wer hat den Weltrekord im 100-Meter-Lauf?
+Wer war der Anführer der Bürgerrechtsbewegung in den USA?
+Wer spielt den Tatort-Kommissar in Münster?
+Wer erfand die Laufmaschine, den Vorläufer des Fahrrads?
+Wer war der jüngste Weltmeister in der Formel 1?
+Wer leitet aktuell die Europäische Kommission?
+Wer schrieb "Faust"?
+Wer gewann 2024 die US-Präsidentschaftswahl?
+Wer war der erste Deutsche im Weltall?
+Wer hat die DNA-Doppelhelix entdeckt?
+Nenne mir den Autor von "Momo".
+
+# HUM_TITLE
+Welchen Beruf hat Angela Merkel vor der Politik ausgeübt?
+Welches Amt hat Frank-Walter Steinmeier?
+Welchen Titel trug Karl der Große?
+Was ist Olaf Scholz von Beruf?
+Welches Amt hatte Joschka Fischer in der Regierung Schröder?
+Welchen Beruf übte Albert Einstein im Patentamt aus?
+Welchen Adelstitel hat Prinz William?
+Welchen Doktortitel hat Karl Lauterbach?
+Welche Position spielt Manuel Neuer?
+Welchen Titel hat der Herrscher von Japan?
+Welchen Beruf hatte Jesus laut Bibel?
+Welches Amt bekleidet Ursula von der Leyen?
+Was war Ronald Reagan, bevor er Präsident wurde?
+Welchen Beruf hat Günther Jauch?
+Welchen Rang hatte Erwin Rommel im Zweiten Weltkrieg?
+Welchen Titel hat das Oberhaupt der katholischen Kirche?
+Was ist Christian Drosten von Beruf?
+Welches Amt hatte Willy Brandt in Berlin vor seiner Kanzlerschaft?
+Welchen Beruf übt Thomas Müller aus?
+Welchen Titel trägt der König von Thailand?
+Was war Alexander von Humboldt von Beruf?
+Welchen akademischen Grad hat Harald Lesch?
+Welches Amt hat Jens Stoltenberg bei der NATO bekleidet?
+Welchen Beruf hatte Karl Marx?
+Welchen Titel bekam Elton John von der Queen?
+Was ist Jürgen Klopp von Beruf?
+Welche Funktion hat Christine Lagarde bei der EZB?
+Welchen Beruf übte Marie Curie aus?
+Welchen Titel trägt das Oberhaupt der Anglikanischen Kirche?
+Was war Johann Wolfgang von Goethe neben Dichter noch von Beruf?
+Welches Amt hat Winfried Kretschmann?
+Welchen Beruf hatte Michelangelo?
+Welchen Titel trug Otto von Bismarck?
+Was ist Dieter Bohlen von Beruf?
+Welchen Rang hatte Claus von Stauffenberg?
+Welche Position hatte Lothar Matthäus in der Nationalmannschaft?
+Welchen Beruf hat Florian Silbereisen?
+Welchen Titel trägt der Herrscher von Monaco?
+Was war Sophie Scholl von Beruf?
+Welches Amt hatte Helmut Schmidt vor seiner Kanzlerschaft?
+Welchen Beruf hatte Sigmund Freud?
+Welchen Titel trug Kaiserin Sisi offiziell?
+Was ist Ranga Yogeshwar von Beruf?
+Welches Amt hat António Guterres?
+Welchen Beruf übt Helene Fischer aus?
+Welchen Ehrentitel trägt Franz Beckenbauer im Fußball?
+Welches Amt hatte Barack Obama vor seiner Präsidentschaft?
+Welchen Beruf hat Jan Böhmermann?
+Welchen Titel trägt ein Professor nach der Habilitation?
+Nenne den Beruf von Hape Kerkeling.
+
+# HUM_DESCRIPTION
+Wer ist Greta Thunberg?
+Wer war Rosa Luxemburg?
+Wer ist Elon Musk?
+Wer war Marlene Dietrich?
+Wer ist Jürgen Klopp?
+Wer war Hildegard von Bingen?
+Wer ist Taylor Swift?
+Wer war Sophie Scholl?
+Wer ist Dirk Nowitzki?
+Wer war Nikola Tesla?
+Wer ist Malala Yousafzai?
+Wer war Heinrich Heine?
+Wer ist Olaf Scholz?
+Wer war Cleopatra?
+Wer ist Helene Fischer?
+Wer war Konrad Adenauer?
+Wer ist Mark Zuckerberg?
+Wer war Frida Kahlo?
+Wer ist Christian Drosten?
+Wer war Ludwig II.?
+Wer ist Sebastian Vettel?
+Wer war Mahatma Gandhi?
+Wer ist Jan Böhmermann?
+Wer war Ada Lovelace?
+Wer ist Igor Levit?
+Wer war Wernher von Braun?
+Wer ist Lionel Messi?
+Wer war Bertha von Suttner?
+Wer ist Volodymyr Selenskyj?
+Wer war Martin Luther King?
+Wer ist Daniel Brühl?
+Wer war Hannah Arendt?
+Wer ist Steffi Graf?
+Wer war Dschingis Khan?
+Wer ist Sahra Wagenknecht?
+Wer war Clara Zetkin?
+Wer ist Bill Gates?
+Wer war Rudi Dutschke?
+Wer ist Nena?
+Wer war Immanuel Kant?
+Wer ist Robert Habeck?
+Wer war Lise Meitner?
+Wer ist Alexander Gerst?
+Wer war Kurt Cobain?
+Was für ein Mensch war Friedrich Nietzsche?
+Wer ist Udo Lindenberg?
+Wer war Otto Lilienthal?
+Wer ist Joanne K. Rowling?
+Wer war Max Planck?
+Erzähl mir, wer Loriot war.

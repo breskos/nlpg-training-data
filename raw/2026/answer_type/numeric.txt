@@ -1,0 +1,672 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# NUM_CODE
+Was ist die Postleitzahl vom Berliner Reichstag?
+Welche Notrufnummer gilt in ganz Europa?
+Wie lautet die Vorwahl von Deutschland?
+Welche Postleitzahl hat Dresden-Neustadt?
+Welche Telefonnummer hat die Polizei in Deutschland?
+Wie lautet die Vorwahl von München?
+Welche ISBN hat die erste Ausgabe von Harry Potter auf Deutsch?
+Welche Telefonnummer hat der Sperr-Notruf für Bankkarten?
+Wie lautet die Ländervorwahl der Schweiz?
+Was ist die Postleitzahl von Hamburg-Altona?
+Welche Bankleitzahl hat die Deutsche Bundesbank in Frankfurt?
+Welche Vorwahl hat Österreich?
+Welche Nummer wählt man in den USA im Notfall?
+Was ist der HTTP-Statuscode für eine nicht gefundene Seite?
+Welche Postleitzahl hat Leipzig-Zentrum?
+Wie lautet die Telefonnummer der Telefonseelsorge?
+Welche Vorwahl hat Berlin?
+Was ist der ASCII-Code für den Buchstaben A?
+Welche Postleitzahl hat die Insel Helgoland?
+Wie lautet der Ländercode von Frankreich bei Internetadressen?
+Welche Nummer hat der ärztliche Bereitschaftsdienst in Deutschland?
+Welchen Farbcode hat Schwarz in HTML?
+Welche Vorwahl hat Großbritannien?
+Was ist die Postleitzahl von Köln-Innenstadt?
+Welche Umsatzsteuer-Identifikationsnummer hat die Deutsche Bahn?
+Welcher Port wird standardmäßig für HTTPS verwendet?
+Welche Vorwahl hat Hamburg?
+Wie lautet die Notrufnummer in Japan?
+Welche Postleitzahl hat Bonn?
+Welchen Code hat der Flughafen Frankfurt?
+Welche Kennung hat der Flughafen München?
+Wie lautet der Ländercode für Deutschland nach ISO?
+Welche Postleitzahl hat Potsdam?
+Welche Vorwahl hat Polen?
+Welchen Code hat der Flughafen Hamburg?
+Welche Postleitzahl hat Garmisch-Partenkirchen?
+Welche Telefonnummer hat die Bahn-Auskunft?
+Was ist der Fehlercode, wenn ein Server intern ausfällt?
+Welche Vorwahl hat Italien?
+Welche Postleitzahl hat die Zugspitze?
+Welchen Unicode hat das Euro-Zeichen?
+Welche Nummer hat der Giftnotruf in Berlin?
+Welche Vorwahl hat Dresden?
+Welchen Code hat der Flughafen Berlin Brandenburg?
+Nenne mir die Postleitzahl von Stuttgart-Mitte.
+
+# NUM_COUNT
+Wie viele Bundesländer hat Deutschland?
+Wie viele Einwohner hat Berlin?
+Wie viele Spieler hat eine Fußballmannschaft auf dem Feld?
+Wie viele Knochen hat ein erwachsener Mensch?
+Wie viele Planeten hat unser Sonnensystem?
+Wie viele Mitgliedstaaten hat die EU?
+Wie viele Zähne hat ein Erwachsener?
+Wie viele Sterne hat die Flagge der USA?
+Wie viele Tore schoss Gerd Müller in der Bundesliga?
+Wie viele Sitze hat der Bundestag?
+Wie viele Sprachen gibt es auf der Welt?
+Wie viele Beine hat eine Spinne?
+Wie viele Bücher hat die Harry-Potter-Reihe?
+Wie viele Länder gibt es in Afrika?
+Wie viele Einwohner hat die Erde?
+Wie viele Oscars gewann der Film Titanic?
+Wie viele Felder hat ein Schachbrett?
+Wie viele Kantone hat die Schweiz?
+Wie viele Herzkammern hat der Mensch?
+Wie viele Studierende gibt es in Deutschland?
+Wie viele Tasten hat eine normale Computertastatur?
+Wie viele Weltmeistertitel hat Deutschland im Fußball?
+Wie viele Saiten hat eine Gitarre?
+Wie viele Menschen sprechen Deutsch als Muttersprache?
+Wie viele Inseln hat Griechenland?
+Wie viele Symphonien hat Beethoven komponiert?
+Wie viele Medaillen gewann Deutschland bei Olympia 2024?
+Wie viele Karten hat ein Skatblatt?
+Wie viele Atomkraftwerke sind in Frankreich in Betrieb?
+Wie viele Elemente hat das Periodensystem?
+Wie viele Bundeskanzler hatte Deutschland bisher?
+Wie viele Tage hat ein Schaltjahr?
+Wie viele Abgeordnete hat das Europäische Parlament?
+Wie viele Haare hat ein Mensch auf dem Kopf?
+Wie viele Strophen hat das Deutschlandlied?
+Wie viele Muskeln hat der menschliche Körper?
+Wie viele Follower hat Cristiano Ronaldo auf Instagram?
+Wie viele Brücken hat Hamburg?
+Wie viele Mitglieder hat der ADAC?
+Wie viele Opern hat Richard Wagner geschrieben?
+Wie viele Kinder bekommt eine Frau in Deutschland im Durchschnitt?
+Wie viele Ringe hat das Olympia-Logo?
+Wie viele Arten von Vögeln gibt es in Deutschland?
+Wie viele Menschen besuchen jährlich das Oktoberfest?
+Wie viele Kapitel hat die Bibel?
+Wie viele Weltwunder der Antike gab es?
+Wie viele Tasten hat ein Klavier?
+Wie viele Abgeordnete sitzen im Sächsischen Landtag?
+Wie viele Autos gibt es in Deutschland?
+Nenne mir die Anzahl der Spieler beim Volleyball pro Team.
+
+# NUM_DATE
+Wann fiel die Berliner Mauer?
+Wann wurde die Bundesrepublik Deutschland gegründet?
+In welchem Jahr landete Apollo 11 auf dem Mond?
+Wann wurde Goethe geboren?
+An welchem Tag ist Weihnachten?
+Wann begann der Zweite Weltkrieg?
+In welchem Jahr wurde der Euro als Bargeld eingeführt?
+Wann ist der Tag der Deutschen Einheit?
+Wann wurde Facebook gegründet?
+In welchem Jahr sank die Titanic?
+Wann war die Reformation?
+Wann ist das nächste Schaltjahr?
+An welchem Datum war der Sturm auf die Bastille?
+Wann wurde das erste iPhone verkauft?
+In welchem Jahr wurde Angela Merkel Bundeskanzlerin?
+Wann beginnt der Frühling astronomisch?
+Wann starb Elvis Presley?
+In welchem Jahr endete der Dreißigjährige Krieg?
+Wann ist Ostern im nächsten Jahr?
+Wann wurde das Grundgesetz verkündet?
+In welchem Jahr wurde die Universität Leipzig gegründet?
+Wann ist der Muttertag in Deutschland?
+Wann wurde die Elbphilharmonie eröffnet?
+In welchem Jahr kam der erste Star-Wars-Film ins Kino?
+Wann war die Fußball-WM in Deutschland?
+Wann hat Kolumbus Amerika erreicht?
+An welchem Tag feiert man Halloween?
+Wann wurde Karl der Große zum Kaiser gekrönt?
+In welchem Jahr wurde die DDR gegründet?
+Wann beginnt in Deutschland die Sommerzeit?
+Wann wurde der Kölner Dom fertiggestellt?
+In welchem Jahr wurde das World Wide Web erfunden?
+Wann ist Silvester?
+Wann wurde Nelson Mandela aus dem Gefängnis entlassen?
+In welchem Jahr gewann Deutschland die erste Fußball-WM?
+Wann wurde der Wiener Kongress abgehalten?
+Wann hat Martin Luther seine Thesen veröffentlicht?
+In welchem Jahr begann die Corona-Pandemie?
+Wann ist der Internationale Frauentag?
+Wann wurde die Europäische Union gegründet?
+In welchem Jahr starb Napoleon?
+Wann fand die erste Mondlandung statt?
+Wann wird in Deutschland der nächste Bundestag gewählt?
+In welchem Jahr wurde Mozart geboren?
+Wann ist der längste Tag des Jahres?
+Wann wurde Google gegründet?
+In welchem Jahr wurde Konrad Zuse geboren?
+Wann wurde die erste E-Mail in Deutschland empfangen?
+Wann begann die Industrielle Revolution?
+Sag mir, wann der Erste Weltkrieg endete.
+
+# NUM_DISTANCE
+Wie weit ist der Mond von der Erde entfernt?
+Wie lang ist der Rhein?
+Wie weit ist es von Berlin nach München?
+Wie hoch ist die Zugspitze?
+Wie tief ist der Marianengraben?
+Wie lang ist die Chinesische Mauer?
+Wie hoch ist der Eiffelturm?
+Wie weit ist die Sonne von der Erde entfernt?
+Wie lang ist ein Marathon?
+Wie breit ist der Ärmelkanal an seiner schmalsten Stelle?
+Wie hoch ist der Mount Everest?
+Wie lang ist die Elbe?
+Wie weit kann ein Adler sehen?
+Wie lang ist ein Fußballfeld?
+Wie hoch ist der Berliner Fernsehturm?
+Wie weit ist es von Hamburg nach Sylt?
+Wie lang ist der Gotthard-Basistunnel?
+Wie tief ist der Bodensee?
+Wie weit ist ein Lichtjahr?
+Wie groß ist ein durchschnittlicher Mann in Deutschland?
+Wie lang ist die Autobahn A7?
+Wie hoch fliegt ein Passagierflugzeug?
+Wie weit ist die Strecke der Tour de France?
+Wie lang ist der Nil?
+Wie hoch ist der Kölner Dom?
+Wie weit ist Dresden von Prag entfernt?
+Wie lang ist der Äquator?
+Wie hoch springt ein Känguru?
+Wie lang ist die Golden Gate Bridge?
+Wie tief kann ein Pottwal tauchen?
+Wie lang ist die Küste von Deutschland?
+Wie weit ist der Mars von der Sonne entfernt?
+Wie hoch ist der Burj Khalifa?
+Wie lang ist ein Tennisplatz?
+Wie weit fliegt ein Zugvogel jährlich?
+Wie lang war die Berliner Mauer?
+Wie hoch ist der Brocken?
+Wie lang ist der Durchmesser der Erde?
+Wie weit ist es von der Erde zum nächsten Stern?
+Wie lang ist die Startbahn am Flughafen Frankfurt?
+Wie lang ist der Jakobsweg ab den Pyrenäen?
+Wie tief ist der Baikalsee?
+Wie hoch ist die höchste Achterbahn der Welt?
+Wie weit springt der Weltrekordhalter im Weitsprung?
+Wie lang ist die Donau?
+Wie hoch ist ein Basketballkorb?
+Wie lang ist die Seilbahn auf die Zugspitze?
+Wie weit kann man bei klarem Wetter am Meer sehen?
+Wie lang ist der Panamakanal?
+Nenne die Entfernung zwischen Köln und Düsseldorf.
+
+# NUM_MONEY
+Wie viel kostet ein Deutschlandticket?
+Was kostet eine Briefmarke für einen Standardbrief?
+Wie hoch ist der Mindestlohn in Deutschland?
+Wie viel verdient ein Bundestagsabgeordneter?
+Was kostet ein Liter Benzin im Durchschnitt?
+Wie teuer ist ein Tesla Model 3?
+Wie viel kostet die Maß auf dem Oktoberfest?
+Wie hoch ist das Kindergeld?
+Was verdient ein Lehrer in Bayern?
+Wie viel kostet ein Ticket für die Fußball-Bundesliga?
+Wie teuer war der Bau der Elbphilharmonie?
+Wie viel Geld hat Elon Musk?
+Wie hoch ist der Rundfunkbeitrag pro Monat?
+Was kostet ein Netflix-Abo?
+Wie viel kostet ein Big Mac in der Schweiz?
+Wie hoch war die Ablösesumme für Neymar?
+Wie viel kostet ein Kilo Kaffee?
+Was kostet die Miete pro Quadratmeter in München?
+Wie viel verdient der Bundeskanzler?
+Wie teuer ist ein Studium in den USA?
+Wie hoch ist das Bürgergeld?
+Wie viel kostet ein iPhone 15?
+Was kostet eine Fahrt mit dem Taxi vom Flughafen in die Stadt?
+Wie teuer war der Flughafen BER?
+Wie viel kostet ein Kilo Butter im Supermarkt?
+Wie hoch ist die Rente im Durchschnitt?
+Was kostet ein Führerschein in Deutschland?
+Wie viel verdient ein Fußballprofi in der Bundesliga?
+Wie teuer ist eine Wohnung in Berlin-Mitte?
+Was kostet eine Kugel Eis in Hamburg?
+Wie hoch ist das Sondervermögen für die Bundeswehr?
+Wie hoch ist das Preisgeld beim Nobelpreis?
+Was kostet ein Einfamilienhaus in Sachsen?
+Wie viel kostet eine Nacht im Hotel Adlon?
+Wie viel hat das teuerste Gemälde der Welt gekostet?
+Was kostet eine Kilowattstunde Strom?
+Wie hoch ist das BAföG maximal?
+Wie viel verdient ein Pfleger im Monat?
+Was kostet ein Jahresticket für den Zoo Leipzig?
+Wie teuer war die Fußball-WM in Katar?
+Wie viel kostet ein Laib Brot beim Bäcker?
+Wie hoch ist der Grundfreibetrag bei der Einkommensteuer?
+Was kostet eine PlayStation 5?
+Wie viel Gage bekommt ein Hollywood-Star pro Film?
+Wie teuer ist ein Liter Milch?
+Wie hoch ist das Elterngeld höchstens?
+Was kostet der Eintritt in die Sagrada Família?
+Wie viel kostet ein Bitcoin aktuell?
+Wie hoch war der Umsatz von Apple im letzten Jahr?
+Nenne mir den Preis eines Döners in Berlin.
+
+# NUM_ORDER
+Welchen Platz belegte Deutschland beim Eurovision Song Contest 2010?
+Auf welchem Platz steht Deutschland im FIFA-Ranking?
+Der wievielte Bundeskanzler ist Olaf Scholz?
+Welchen Rang hat der Mount Everest unter den höchsten Bergen?
+Der wievielte Präsident der USA war Abraham Lincoln?
+Auf welchem Platz landete Deutschland im Medaillenspiegel von Tokio?
+Der wievielte Planet von der Sonne aus ist die Erde?
+Welchen Platz belegt Berlin bei den größten Städten der EU?
+Auf welchem Platz steht der FC Bayern in der ewigen Tabelle?
+Der wievielte Buchstabe im Alphabet ist das M?
+Welchen Platz belegt Deutsch unter den meistgesprochenen Sprachen?
+Auf welchem Rang liegt Deutschland bei der Wirtschaftsleistung weltweit?
+Welchen Platz erreichte Sebastian Vettel in der WM 2014?
+Der wievielte Papst ist Franziskus mit diesem Namen?
+Welchen Platz belegt Deutschland im PISA-Ranking?
+Auf welchem Platz steht die Elbe bei den längsten Flüssen Deutschlands?
+Welchen Rang hat Hamburg bei den größten Häfen Europas?
+Der wievielte Monat im Jahr ist der Oktober?
+Auf welchem Platz landete der Hamburger SV in der Saison 2017/18?
+Der wievielte Bundespräsident ist Frank-Walter Steinmeier?
+Welchen Platz belegte Jan Ullrich bei der Tour de France 1997?
+Auf welchem Platz steht Deutschland im Pressefreiheits-Index?
+Der wievielte Tag der Woche ist der Donnerstag nach deutscher Zählung?
+Welchen Platz belegte Katarina Witt in Sarajevo 1984?
+Auf welchem Rang liegt Dresden bei den größten Städten Sachsens?
+Welchen Platz in der Thronfolge hat Prinz George?
+Der wievielte Ton der Tonleiter ist die Quinte?
+Auf welchem Platz stand "Despacito" in den deutschen Charts?
+Welchen Rang belegt die Schweiz im Glücksreport der UN?
+Welcher Platz ist bei der Formel 1 die Pole-Position?
+Auf welchem Platz steht Python im TIOBE-Index?
+Welchen Rang hat der Rhein unter den längsten Flüssen Europas?
+Der wievielte Satz von Beethovens Neunter enthält die Ode an die Freude?
+Auf welchem Platz endete Deutschland bei der WM 2018 in seiner Gruppe?
+Welchen Platz hat Deutschland bei den Exporten weltweit?
+Welche Stelle hat Gold in der Rangfolge der Medaillen?
+Auf welchem Platz steht Wikipedia bei den meistbesuchten Webseiten?
+Welchen Platz belegte Lena beim Eurovision Song Contest 2011?
+Der wievielte Mensch auf dem Mond war Buzz Aldrin?
+Auf welchem Platz steht München bei der Lebensqualität weltweit?
+Welchen Rang belegte die Titanic bei den größten Schiffen ihrer Zeit?
+Welcher Platz in der Bundesliga führt zum Abstieg?
+Auf welchem Rang steht Deutschland bei der Anzahl der Nobelpreisträger?
+Der wievielte Planet ist Saturn im Sonnensystem?
+Welchen Platz erreichte Rammstein mit "Du hast" in den US-Charts?
+Auf welchem Platz steht Leipzig bei den am schnellsten wachsenden Städten?
+Der wievielte Tag des Jahres ist der 1. Februar?
+Welchen Platz belegt der Kilimandscharo unter den Seven Summits nach Höhe?
+Der wievielte Teil von Star Wars ist "Das Imperium schlägt zurück"?
+Nenne den Platz von Deutschland im Global Innovation Index.
+
+# NUM_OTHER
+Wie hoch ist die Lichtgeschwindigkeit in Kilometer pro Sekunde, gerundet?
+Welche Schuhgröße hat ein durchschnittlicher deutscher Mann?
+Wie viele Kalorien hat ein Apfel?
+Wie hoch ist der IQ eines Durchschnittsmenschen?
+Welche Frequenz hat der Kammerton A?
+Welche Stärke hatte das Erdbeben in Japan 2011?
+Wie hoch ist der Blutdruck eines gesunden Menschen?
+Wie viel Promille darf man in Deutschland beim Autofahren haben?
+Welche Lautstärke hat ein Presslufthammer in Dezibel?
+Wie hoch ist der pH-Wert von Wasser?
+Welche Spannung hat eine Steckdose in Deutschland?
+Wie viele PS hat ein Porsche 911?
+Wie hoch ist die Auflösung von Full HD?
+Welche Windstärke hat ein Orkan?
+Wie viel Strom verbraucht ein Haushalt im Jahr?
+Welche Koordinaten hat der Nordpol?
+Wie hoch ist der Puls eines Erwachsenen in Ruhe?
+Welche Bildwiederholrate hat ein Kinofilm?
+Wie viele Umdrehungen pro Minute macht eine Festplatte?
+Welche Kapazität hat der Akku eines Smartphones?
+Wie hoch ist der Luftdruck auf Meereshöhe?
+Wie stark ist die Erdanziehungskraft?
+Wie viel CO2 stößt ein Deutscher pro Jahr aus?
+Welche Taktfrequenz hat ein moderner Prozessor?
+Wie hoch ist der Zuckergehalt einer Cola?
+Welche Leistung hat ein Windrad?
+Welche Note bekam der Film Oppenheimer bei IMDb?
+Wie hoch ist der Grenzwert für Feinstaub in Deutschland?
+Wie viele Megapixel hat eine gute Kamera?
+Welche Helligkeit hat eine LED-Lampe in Lumen?
+Welche Wellenlänge hat rotes Licht?
+Welche Bandbreite hat ein Glasfaseranschluss?
+Welche Gradzahl hat ein rechter Winkel?
+Welchen Breitengrad hat Hamburg?
+Wie viele Punkte hat der DAX aktuell?
+Welche Dioptrienzahl hat eine leichte Kurzsichtigkeit?
+Wie viel Energie verbraucht ein Mensch beim Joggen?
+Welchen Body-Mass-Index hat ein normalgewichtiger Mensch?
+Wie hoch ist die Strahlung bei einem Röntgenbild?
+Welche Speicherkapazität hat eine Blu-ray?
+Wie viele Kalorien hat eine Tafel Schokolade?
+Welche Magnitude hat der hellste Stern am Himmel?
+Wie hoch ist der Kalorienbedarf eines Erwachsenen pro Tag?
+Welche Oktanzahl hat Super-Benzin?
+Wie viel Vitamin C braucht ein Erwachsener pro Tag?
+Welchen Wirkungsgrad hat eine Solarzelle?
+Wie hoch ist die Wahrscheinlichkeit, im Lotto sechs Richtige zu haben?
+Welche Dichte hat Gold?
+Welcher Wert ist die Eulersche Zahl?
+Nenne den Wert der Kreiszahl Pi auf zwei Nachkommastellen.
+
+# NUM_PERCENT
+Wie viel Prozent der Erde sind mit Wasser bedeckt?
+Wie hoch ist die Arbeitslosenquote in Deutschland?
+Wie viel Prozent der Deutschen sind Vegetarier?
+Welchen Anteil hat erneuerbare Energie am deutschen Strommix?
+Wie viel Prozent hat die SPD bei der letzten Bundestagswahl bekommen?
+Wie hoch ist die Inflationsrate aktuell?
+Wie viel Prozent des Körpers bestehen aus Wasser?
+Welcher Anteil der Weltbevölkerung lebt in Städten?
+Wie viel Prozent der Deutschen rauchen?
+Wie hoch ist der Alkoholgehalt von Wodka?
+Wie viel Prozent Sauerstoff enthält die Luft?
+Wie hoch war die Wahlbeteiligung bei der Europawahl?
+Welcher Anteil der Deutschen hat Abitur?
+Wie viel Prozent der Studierenden sind Frauen?
+Wie hoch ist die Erfolgsquote beim Elfmeter in der Bundesliga?
+Wie viel Prozent der Weltbevölkerung sind Christen?
+Wie hoch ist der Fettanteil in Vollmilch?
+Welchen Anteil hat China am weltweiten CO2-Ausstoß?
+Wie viel Prozent der Deutschen besitzen ein Smartphone?
+Wie hoch ist die Quote der Frauen im Bundestag?
+Wie viel Prozent der Ehen in Deutschland werden geschieden?
+Welcher Anteil des Regenwaldes wurde bereits abgeholzt?
+Wie hoch ist die Impfquote gegen Masern in Deutschland?
+Wie viel Prozent Kakao hat Zartbitterschokolade?
+Welchen Anteil haben Elektroautos an den Neuzulassungen?
+Wie hoch ist die Staatsverschuldung im Verhältnis zum BIP?
+Wie viel Prozent der Deutschen wohnen zur Miete?
+Wie hoch ist die Mehrwertsteuer auf Lebensmittel?
+Welcher Anteil der Erdoberfläche ist Wüste?
+Wie viel Prozent der Bevölkerung sind Linkshänder?
+Wie hoch ist die Abbruchquote im Studium?
+Wie viel Prozent der DNA teilen Menschen mit Schimpansen?
+Wie hoch ist der Ballbesitz von Spanien bei Länderspielen im Schnitt?
+Welcher Anteil der Deutschen lebt in Ostdeutschland?
+Wie viel Prozent der Lebensmittel werden weggeworfen?
+Wie hoch ist der Marktanteil von Android?
+Wie viel Prozent der Weltbevölkerung haben Zugang zum Internet?
+Welchen Anteil an der Bevölkerung haben Menschen über 65?
+Wie viel Prozent Zinsen bekommt man auf ein Tagesgeldkonto?
+Wie hoch ist die Trefferquote von Dirk Nowitzki bei Freiwürfen?
+Wie viel Prozent der Wählerstimmen braucht eine Partei für den Bundestag?
+Welcher Anteil der Menschen ist von Migräne betroffen?
+Wie viel Prozent des Stroms kommt in Frankreich aus Atomkraft?
+Wie hoch ist der Anteil von Frauen in Führungspositionen?
+Wie viel Prozent der Deutschen sind Mitglied in einem Sportverein?
+Wie hoch war die Zustimmung zur Wiedervereinigung in Umfragen?
+Welcher Anteil der Arbeitnehmer arbeitet im Homeoffice?
+Wie viel Prozent der Deutschen glauben an Gott?
+Wie hoch ist die Akkuladung nach einer Stunde Schnellladen?
+Nenne den Anteil der Kohle am deutschen Strommix.
+
+# NUM_PERIOD
+Wie lange dauert eine Schwangerschaft?
+Wie lange lebt ein Hund durchschnittlich?
+Wie lange dauerte der Dreißigjährige Krieg?
+Wie lange braucht das Licht von der Sonne zur Erde?
+Wie lange dauert ein Fußballspiel?
+Wie alt wurde Johann Sebastian Bach?
+Wie lange dauert ein Flug von Frankfurt nach New York?
+Wie lange war Helmut Kohl Bundeskanzler?
+Wie lange braucht die Erde für eine Umrundung der Sonne?
+Wie lange dauert ein Bachelorstudium?
+Wie alt kann eine Schildkröte werden?
+Wie lange dauert die Fahrt mit dem ICE von Berlin nach München?
+Wie lange bleibt Alkohol im Blut?
+Wie lange dauerte der Bau des Kölner Doms?
+Wie lange hält eine Batterie im Smartphone?
+Wie lange muss man ein Ei für ein weiches Frühstücksei kochen?
+Wie lange dauert die Amtszeit des Bundespräsidenten?
+Wie alt ist das Universum?
+Wie lange hat der Erste Weltkrieg gedauert?
+Wie lange dauert ein Marathon für Hobbyläufer?
+Wie lange schläft ein Neugeborenes am Tag?
+Wie lange ist die Garantie für Elektrogeräte in der EU?
+Wie lange dauert eine Ausbildung zum Bäcker?
+Wie lange regierte Königin Elisabeth II.?
+Wie lange dauert eine Mondfinsternis?
+Wie alt wurde Konrad Adenauer?
+Wie lange stand die Berliner Mauer?
+Wie lange braucht ein Brief innerhalb Deutschlands?
+Wie lange dauert eine Legislaturperiode im Bundestag?
+Wie lange kann ein Mensch ohne Wasser überleben?
+Wie lange dauert ein Tag auf dem Mars?
+Wie lange dauerte die Teilung Deutschlands?
+Wie lange muss man Nudeln kochen?
+Wie lange hat die Apollo-11-Mission gedauert?
+Wie alt ist die Erde?
+Wie lange dauert die Elternzeit maximal?
+Wie lange braucht Plastik, um sich zu zersetzen?
+Wie lange dauerte die Fußball-WM 2014?
+Wie lange war Nelson Mandela im Gefängnis?
+Wie lange dauert ein Halbmarathon für Profis?
+Wie alt wird ein Elefant?
+Wie lange bleibt man in Deutschland in der Probezeit beim Führerschein?
+Wie lange dauerte der Bau der Chinesischen Mauer?
+Wie lange hält sich Milch im Kühlschrank?
+Wie lange dauert der Ramadan?
+Wie lange braucht man zu Fuß von Dresden nach Pirna?
+Wie lang ist die Halbwertszeit von Uran-235?
+Wie lange war Joachim Löw Bundestrainer?
+Wie lange braucht eine Wunde zum Heilen?
+Nenne die Dauer eines Handballspiels.
+
+# NUM_SPEED
+Wie schnell ist ein Gepard?
+Wie schnell fährt ein ICE maximal?
+Wie schnell ist der Schall?
+Wie schnell fliegt ein Airbus A380?
+Wie schnell kann Usain Bolt laufen?
+Mit welcher Geschwindigkeit dreht sich die Erde am Äquator?
+Wie schnell darf man in einer Spielstraße fahren?
+Wie schnell ist ein Formel-1-Wagen auf der Geraden?
+Wie schnell fliegt eine Biene?
+Wie schnell ist das Licht?
+Wie schnell schwimmt ein Delfin?
+Mit welcher Geschwindigkeit fährt ein E-Scooter höchstens?
+Wie schnell ist ein Wanderfalke im Sturzflug?
+Wie schnell darf ein LKW auf der Autobahn fahren?
+Wie schnell ist eine Internetverbindung mit Glasfaser?
+Wie schnell fliegt die ISS um die Erde?
+Wie schnell ist ein Tennis-Aufschlag von Profis?
+Mit welcher Geschwindigkeit fließt der Rhein?
+Wie schnell wächst ein Fingernagel?
+Wie schnell ist ein Rennpferd?
+Wie schnell darf man innerorts in Deutschland fahren?
+Wie schnell ist der Transrapid gefahren?
+Wie schnell ist der Wind bei einem Hurrikan der Kategorie 5?
+Wie schnell fährt ein Radprofi bei der Tour de France im Durchschnitt?
+Wie schnell ist eine Schnecke?
+Mit welcher Geschwindigkeit fliegt eine Gewehrkugel?
+Wie schnell ist ein Strauß?
+Wie schnell kann ein Mensch schwimmen?
+Wie schnell fährt die Wuppertaler Schwebebahn?
+Wie schnell ist ein Torschuss im Fußball?
+Wie schnell bewegt sich ein Tsunami im offenen Meer?
+Wie schnell darf man mit dem Auto in Österreich auf der Autobahn fahren?
+Wie schnell fährt ein Schiff auf dem Rhein?
+Wie schnell ist der schnellste Zug der Welt?
+Wie schnell rollt eine Lawine?
+Mit welcher Geschwindigkeit fällt ein Fallschirmspringer?
+Wie schnell ist die Concorde geflogen?
+Wie schnell läuft ein Hobbyjogger im Schnitt?
+Wie schnell ist ein Eisschnellläufer?
+Wie schnell wächst Bambus pro Tag?
+Wie schnell fährt eine Achterbahn maximal?
+Wie schnell ist ein Pfeil beim Bogenschießen?
+Wie schnell bewegt sich die Erde um die Sonne?
+Wie schnell darf ein Traktor auf der Straße fahren?
+Wie schnell fliegt ein Kolibri?
+Wie schnell ist ein Skispringer beim Absprung?
+Wie schnell fährt ein Bus in der Stadt im Durchschnitt?
+Wie schnell ist eine Rakete beim Verlassen der Erdatmosphäre?
+Wie schnell ist eine Hauskatze?
+Nenne die Höchstgeschwindigkeit eines Pedelecs mit Motorunterstützung.
+
+# NUM_TEMP
+Bei welcher Temperatur kocht Wasser?
+Wie heiß ist die Oberfläche der Sonne?
+Wie kalt ist es auf dem Mount Everest?
+Bei wie viel Grad gefriert Wasser?
+Wie hoch ist die normale Körpertemperatur des Menschen?
+Welche Temperatur hat Lava?
+Wie warm ist die Ostsee im Sommer?
+Wie kalt kann es in Sibirien werden?
+Ab welcher Temperatur spricht man von Fieber?
+Wie heiß wird ein Backofen maximal?
+Welche Temperatur hat der Erdkern?
+Wie warm war der heißeste Tag in Deutschland?
+Bei welcher Temperatur schmilzt Eisen?
+Wie kalt ist der absolute Nullpunkt?
+Welche Temperatur sollte ein Kühlschrank haben?
+Wie warm ist es im Sommer in Dubai?
+Bei welcher Temperatur wäscht man Handtücher?
+Wie heiß ist ein Blitz?
+Welche Durchschnittstemperatur hat Deutschland?
+Wie kalt ist es in der Antarktis im Winter?
+Bei welcher Temperatur sollte man Rotwein servieren?
+Wie warm ist das Wasser im Mittelmeer im August?
+Welche Temperatur hat der Weltraum?
+Wie heiß wird es in einer Sauna?
+Bei welcher Temperatur schmilzt Schokolade?
+Wie kalt war der kälteste Winter in Berlin?
+Welche Temperatur hat flüssiger Stickstoff?
+Wie heiß ist Kaffee direkt nach dem Brühen?
+Wie warm ist es auf der Venus?
+Bei welcher Temperatur sollte man Hähnchen garen?
+Wie kalt ist eine Gefriertruhe?
+Welche Temperatur hat ein Lagerfeuer?
+Wie warm sollte ein Schlafzimmer sein?
+Bei welcher Temperatur verdampft Alkohol?
+Wie heiß ist ein Lötkolben?
+Welche Temperatur hat das Wasser im Toten Meer?
+Wie kalt wird es auf dem Mars?
+Bei welcher Temperatur brennt Papier?
+Wie warm ist der Golfstrom?
+Welche Temperatur hatte der Sommer 2003 in Frankreich im Maximum?
+Wie heiß ist eine Herdplatte auf höchster Stufe?
+Bei welcher Temperatur sterben Bakterien ab?
+Wie warm ist das Wasser in einem Whirlpool?
+Welche Temperatur misst man in einem Iglu?
+Wie kalt ist das Wasser in der Nordsee im Winter?
+Bei welcher Temperatur sollte man Babymilch geben?
+Wie heiß ist die Flamme eines Bunsenbrenners?
+Welche Temperatur hat ein Gletscher im Inneren?
+Wie warm ist es am Äquator durchschnittlich?
+Nenne die Temperatur, bei der Butter schmilzt.
+
+# NUM_VOLSIZE
+Wie groß ist die Fläche von Bayern?
+Wie viel Liter passen in eine Badewanne?
+Wie groß ist der Bodensee?
+Welche Fläche hat Berlin?
+Wie groß ist ein Fußballfeld in Quadratmetern?
+Welches Volumen hat ein Fass Bier?
+Wie groß ist die Wohnfläche einer durchschnittlichen Wohnung in Deutschland?
+Wie groß ist der Amazonas-Regenwald?
+Wie viel Liter fasst ein Tank eines Kleinwagens?
+Welche Größe hat ein Blatt DIN A4?
+Wie groß ist das Saarland?
+Wie viel Wasser enthält der Bodensee?
+Wie groß ist die Oberfläche der Erde?
+Welche Fläche hat Russland?
+Wie groß ist ein Tennisplatz in Quadratmetern?
+Wie viel Liter Blut hat ein Mensch?
+Wie groß ist die Antarktis?
+Welches Volumen hat ein Standardcontainer?
+Wie groß ist der Central Park?
+Wie viel Liter fasst ein Weinglas?
+Wie groß ist die Fläche von Deutschland?
+Welche Größe hat ein Handballfeld?
+Wie groß ist das Volumen der Erde?
+Wie viel passt in eine Flasche Wein?
+Wie groß ist die Insel Rügen?
+Welche Fläche hat der Vatikan?
+Wie groß ist ein Olympia-Schwimmbecken?
+Wie viel Liter Wasser verbraucht ein Deutscher am Tag?
+Wie groß ist die Sahara?
+Welche Grundfläche hat die Cheops-Pyramide?
+Wie groß ist ein Parkplatz in Deutschland?
+Wie viel fasst eine Maß Bier?
+Wie groß ist das Ozonloch?
+Welche Fläche hat Sachsen?
+Wie groß ist eine Schulturnhalle?
+Wie viel Liter hat ein Ölfass?
+Wie groß ist der Tempelhofer Park?
+Welche Größe hat ein Bildschirm eines Standard-Laptops?
+Wie groß ist das Mittelmeer?
+Wie viel Liter fasst die Lunge?
+Wie groß ist eine Briefmarke?
+Welche Fläche hat Liechtenstein?
+Wie groß ist das Speichervolumen der Edertalsperre?
+Wie viele Kubikmeter Holz passen auf einen LKW?
+Wie groß ist die Fläche des Flughafens Frankfurt?
+Welche Größe hat ein Kingsize-Bett?
+Wie groß ist das Gehirn eines Menschen im Volumen?
+Wie viel Liter fasst ein Kaffeebecher to go?
+Wie groß ist Grönland?
+Nenne die Fläche von Österreich.
+
+# NUM_WEIGHT
+Wie schwer ist ein Blauwal?
+Wie viel wiegt ein Liter Wasser?
+Wie schwer ist das menschliche Gehirn?
+Wie viel wiegt ein neugeborenes Baby im Durchschnitt?
+Wie schwer ist die Erde?
+Wie viel wiegt ein Elektroauto?
+Wie schwer ist ein Goldbarren?
+Wie viel wiegt ein Fußball?
+Wie schwer ist der Eiffelturm?
+Wie viel wiegt ein Laptop durchschnittlich?
+Wie schwer ist ein afrikanischer Elefant?
+Wie viel wiegt eine Biene?
+Wie schwer darf Handgepäck im Flugzeug sein?
+Wie viel wiegt ein Smartphone?
+Wie schwer ist ein Kubikmeter Beton?
+Wie viel wiegt die Freiheitsstatue?
+Wie schwer ist ein Eisbär?
+Wie viel Gewicht darf ein Pkw-Anhänger haben?
+Wie schwer ist eine Ein-Euro-Münze?
+Wie viel wiegt ein Paket Mehl?
+Wie schwer ist die Kugel beim Kugelstoßen der Männer?
+Wie viel wiegt ein Liter Milch?
+Wie schwer ist die größte Glocke im Kölner Dom?
+Wie viel wiegt ein Airbus A380 beim Start?
+Wie schwer wird ein Bernhardiner?
+Wie viel wiegt ein Hühnerei?
+Wie schwer ist der Mond?
+Wie viel wiegt das menschliche Herz?
+Wie schwer war der schwerste Mensch der Welt?
+Wie viel wiegt eine Kuh?
+Wie schwer ist ein Fahrrad aus Carbon?
+Wie viel wiegt ein Sack Zement?
+Wie schwer ist die Haut eines Menschen insgesamt?
+Wie viel wiegt eine Hauskatze?
+Wie schwer ist ein Container voll beladen?
+Wie viel wiegt ein Basketball?
+Wie schwer ist ein Grizzlybär?
+Wie viel wiegt eine Tafel Schokolade?
+Wie schwer ist die ISS?
+Wie viel wiegt ein Kleinwagen?
+Wie schwer ist ein Pottwal?
+Wie viel wiegt ein Brief, der als Standardbrief gilt, höchstens?
+Wie schwer ist ein Diamant mit einem Karat?
+Wie viel wiegt eine Wassermelone?
+Wie schwer ist ein Sumo-Ringer im Durchschnitt?
+Wie viel wiegt der Rucksack eines Grundschülers maximal?
+Wie schwer ist eine Bowlingkugel?
+Wie viel wiegt eine Giraffe?
+Wie schwer ist ein Schwerlast-LKW insgesamt höchstens?
+Nenne das Gewicht eines Golfballs.

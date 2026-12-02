@@ -1,0 +1,518 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# ENT_OTHER
+Wie heißt der Hammer von Thor?
+Welche Dateiformate kann man für Bilder verwenden?
+Welches Spielzeug war in den Neunzigern ein Hit bei Kindern?
+Wie heißt der mächtigste Zauberstab in Harry Potter?
+Welche Auszeichnung bekommen Schauspieler in Hollywood?
+Welchen Preis bekam Albert Einstein 1921?
+Welche Sternbilder sieht man im Winter?
+Wie heißt die Raumstation, die um die Erde kreist?
+Welche Waffe benutzte Robin Hood?
+Welches Werkzeug braucht man, um eine Schraube festzuziehen?
+Welches Material nutzt man für Surfbretter?
+Wie heißt der Ring in Herr der Ringe?
+Welche Kleidung trägt man zum Oktoberfest?
+Welche Gesetze regeln das Arbeitsrecht in Deutschland?
+Welches Möbelstück erfand Michael Thonet?
+Welcher Gegenstand wird bei den Olympischen Spielen entzündet?
+Welche Spielkarten benutzt man beim Skat?
+Welche Planeten gehören zu den Gasriesen?
+Welches Teleskop wurde 2021 ins All geschossen?
+Welche Kopfbedeckung trägt ein Bischof?
+Welches Gesetz regelt in Deutschland den Datenschutz?
+Welches Spiel spielt man mit 32 Figuren auf 64 Feldern?
+Welche Steuer zahlt man beim Einkaufen?
+Welche Theorie stellte Charles Darwin auf?
+Welcher Komet kommt alle 76 Jahre zur Erde?
+Welcher Edelstein ist der härteste?
+Welche Kleidungsstücke gehören zu einem Smoking?
+Was bekommt man in Deutschland bei der Geburt eines Kindes vom Staat?
+Welcher Vertrag gründete die Europäische Union?
+Welche Software nutzt man für Tabellenkalkulationen?
+Welches Spielzeug besteht aus bunten Klemmbausteinen?
+Welche Medaille bekommt der Drittplatzierte bei Olympia?
+Welche Galaxie ist unsere Nachbargalaxie?
+Welches Dokument braucht man für eine Reise in die USA?
+Welche Möbel verkauft IKEA am häufigsten?
+Welcher Baustil prägt die Altstadt von Quedlinburg?
+Welcher Schatz wurde in Troja gefunden?
+Wie heißt der Hut von Sherlock Holmes?
+Welcher Preis wird jährlich in Stockholm vergeben?
+Welche Schuhe trägt man beim Ballett?
+Welches Schmuckstück schenkt man traditionell zur Verlobung?
+Welcher Kristall wird in Uhren verwendet?
+Welche Glücksbringer verschenkt man an Silvester?
+Welches Zertifikat brauchen Elektrogeräte in der EU?
+Nenne ein Werkzeug, das ein Tischler täglich benutzt.
+
+# ENT_PLANT
+Welcher Baum verliert im Winter seine Nadeln?
+Welche Pflanze ist das Wahrzeichen der Alpen?
+Welcher Baum ist in Deutschland am häufigsten?
+Welche Blumen blühen als erste im Frühling?
+Welche Pflanzen fressen Insekten?
+Aus welcher Pflanze wird Kaffee gewonnen?
+Welcher Baum hat die größten Früchte?
+Welche Pflanze ist das Symbol von Irland?
+Welche Kräuter wachsen gut auf dem Balkon?
+Welcher Baum kann mehrere tausend Jahre alt werden?
+Welche Pflanze wird für Leinen verwendet?
+Welche Blume ist die Nationalblume der Niederlande?
+Welche Pflanzen wachsen in der Wüste?
+Aus welcher Pflanze wird Zucker in Europa gewonnen?
+Welcher Baum liefert Ahornsirup?
+Welche Pflanze ist für Katzen giftig?
+Welche Blume schenkt man zum Valentinstag?
+Welche Pflanze wächst am schnellsten?
+Welcher Baum steht oft auf Dorfplätzen in Deutschland?
+Welche Pflanze nutzt man für Tequila?
+Welche Getreidearten werden in Deutschland angebaut?
+Welche Pflanze verursacht Heuschnupfen besonders oft?
+Welcher Baum trägt Eicheln?
+Welche Blume folgt dem Lauf der Sonne?
+Welche Zimmerpflanze ist besonders pflegeleicht?
+Welche Pflanze ist das Symbol für Japan?
+Welche Algen kann man essen?
+Aus welcher Pflanze wird Schokolade hergestellt?
+Welcher Baum ist der höchste der Welt?
+Welche Pflanze ist der Hauptbestandteil von Pesto?
+Welche Pflanzen wachsen im Regenwald?
+Welche Blume ist giftig, aber sehr beliebt im Garten?
+Welcher Strauch trägt Hagebutten?
+Welche Pflanze riecht nach Zitrone?
+Welcher Baum wird als Weihnachtsbaum am häufigsten verkauft?
+Welche Heilpflanze hilft bei Erkältung?
+Welche Pflanzen eignen sich für einen schattigen Garten?
+Welche Pflanze wird für Jeansstoff angebaut?
+Welche Gemüsesorten wachsen unter der Erde?
+Welcher Baum blüht in Japan im Frühling rosa?
+Welche Pflanze ist das Landessymbol von Kanada?
+Welcher Pilz ist der giftigste in Europa?
+Welche Pflanze brennt auf der Haut?
+Welches Moos wächst in Mooren?
+Nenne eine Pflanze, die nachts blüht.
+
+# ENT_PRODUCT
+Welches Smartphone hat Apple 2007 vorgestellt?
+Welches Auto ist das meistverkaufte in Deutschland?
+Welches Produkt hat Coca-Cola berühmt gemacht?
+Welche Spielkonsole ist die meistverkaufte aller Zeiten?
+Welche Schokoladenmarke kommt aus der Schweiz?
+Welcher Turnschuh von Adidas ist ein Klassiker?
+Welches Betriebssystem ist auf den meisten Computern installiert?
+Welches Produkt verkauft Tesla neben Autos?
+Welche Marke stellt den Golf her?
+Welches Duschgel ist in Deutschland am beliebtesten?
+Welches Tablet ist am weitesten verbreitet?
+Welche Kaffeemarke wirbt mit George Clooney?
+Welcher Kühlschrank ist der sparsamste auf dem Markt?
+Welches Produkt ist das bekannteste von Haribo?
+Welche Uhrenmarke ist ein Statussymbol?
+Welche Jeansmarke wurde von Levi Strauss gegründet?
+Welcher Staubsauger ist laut Stiftung Warentest der beste?
+Welches Brettspiel von Hasbro handelt von Immobilien?
+Welche E-Bike-Marke ist in Deutschland am erfolgreichsten?
+Welches Produkt hat Dyson bekannt gemacht?
+Welcher Sportwagen kommt aus Stuttgart-Zuffenhausen?
+Welche Software hat Microsoft am meisten verkauft?
+Welches Getränk produziert Red Bull?
+Welche Kamera ist bei Profifotografen beliebt?
+Welche Nuss-Nougat-Creme ist am bekanntesten?
+Welches Elektroauto ist am meisten verkauft worden?
+Welcher Laptop ist für Studenten besonders geeignet?
+Welche Zahnpasta empfehlen Zahnärzte?
+Welches Produkt erfand Melitta Bentz?
+Welches Kinderspielzeug stellt Playmobil her?
+Welche Kopfhörer haben die beste Geräuschunterdrückung?
+Welches Fahrrad ist ein Klassiker aus der DDR?
+Welches Waschmittel ist in Deutschland Marktführer?
+Welches Parfum machte Coco Chanel berühmt?
+Welche Biermarke ist die meistverkaufte in Deutschland?
+Welche Limonade wurde in der DDR als Cola-Ersatz verkauft?
+Welches Mobiltelefon von Nokia war unzerstörbar?
+Welches Spiel für die PlayStation wurde am häufigsten verkauft?
+Welcher Sprachassistent stammt von Amazon?
+Welches Taschenmesser kommt aus der Schweiz?
+Welche Marke stellt den Thermomix her?
+Welche Gummibärchen sind vegan?
+Welches Flugzeug von Airbus ist das größte?
+Welches Produkt hat Nivea berühmt gemacht?
+Nenne ein Produkt, das von der Firma Lego verkauft wird.
+
+# ENT_RELIGION
+Welche Religion ist in Indien am weitesten verbreitet?
+Welcher Religion gehört der Dalai Lama an?
+Welche Religion hat die meisten Anhänger weltweit?
+Welche Konfession ist in Norddeutschland vorherrschend?
+Welche Religion entstand auf der Arabischen Halbinsel?
+Welcher Glaube ist in Thailand verbreitet?
+Welche Religion hat Martin Luther reformiert?
+Welche Religion praktizieren Sikhs?
+Welcher Religion gehören die meisten Menschen in Polen an?
+Welche Religion wird in Japan neben dem Buddhismus praktiziert?
+Welche Glaubensgemeinschaft geht von Tür zu Tür?
+Welche Religion verehrt Krishna?
+Welche Religion ist die älteste monotheistische?
+Welche Religion hatten die Wikinger?
+Welche Religion ist in Griechenland Staatsreligion?
+Welche Glaubensrichtung gründete John Wesley?
+Welche Religion ist in Indonesien am stärksten vertreten?
+Welche Religion hat ihren Ursprung in Persien und verehrt Ahura Mazda?
+Welcher Glaube ist in Tibet verbreitet?
+Welche Religion feiert das Lichterfest Diwali?
+Welche Konfession hat der Papst?
+Welche Religion herrscht im Iran vor?
+Welche Religion ist in Äthiopien am ältesten?
+Welche Religion hatten die alten Ägypter?
+Welche Konfession ist in Bayern die größte?
+Welche Religion entstand im 19. Jahrhundert in Persien und betont die Einheit der Menschheit?
+Welche Religion verehrt die Göttin Kali?
+Welche Glaubensgemeinschaft lebt in Pennsylvania ohne moderne Technik?
+Welche Religion ist in Russland am weitesten verbreitet?
+Welche Religion hat ihren Sitz in Salt Lake City?
+Welcher Religion gehörte Mahatma Gandhi an?
+Welche Religion praktiziert man auf Bali?
+Welche Glaubensrichtung des Islam ist im Irak verbreitet?
+Welche Religion kennt das Nirwana?
+Welche Religion gibt es in Ostdeutschland am häufigsten?
+Welche Religion entstand in Jamaika?
+Welche Konfession hatte Johann Sebastian Bach?
+Welche Religion ist in der Mongolei verbreitet?
+Welche Religion wird in China als Philosophie und Religion zugleich gesehen?
+Welcher Religion folgten die alten Perser vor dem Islam?
+Welche Religion war im Römischen Reich ab 380 Staatsreligion?
+Welche Religion feiert Chanukka?
+Welche Glaubensrichtung ist in Schweden vorherrschend?
+Welche Religion hat die Kaaba als Heiligtum?
+Nenne eine Religion, die an Wiedergeburt glaubt.
+
+# ENT_SPORT
+Welche Sportart ist in Deutschland am beliebtesten?
+Welche Sportart betreibt Roger Federer?
+Welche Wintersportarten gibt es bei Olympia?
+Welche Sportart wird mit einem Puck gespielt?
+Welche Sportart ist der Nationalsport von Japan?
+Welche Sportart kombiniert Schwimmen, Radfahren und Laufen?
+Welche Sportart wurde von James Naismith erfunden?
+Welche Sportart ist in Indien besonders populär?
+Welche Sportart betrieb Muhammad Ali?
+Welche Sportart wird auf einem Grün mit Löchern gespielt?
+Welche Kampfsportart kommt aus Korea?
+Welche Sportart ist in Neuseeland Nationalsport?
+Welche Sportart übte Steffi Graf aus?
+Welche Sportart betreibt man auf Wellen?
+Welche Sportart ist seit 2021 olympisch und wird auf Rollen gefahren?
+Welche Sportart kombiniert Skilanglauf und Schießen?
+Welche Sportart ist in den USA am beliebtesten?
+Welche Sportart wird mit einem Federball gespielt?
+Welche Sportart betreibt Magnus Carlsen?
+Welche Sportart wird im Wasser mit einem Ball und Toren gespielt?
+Welche Sportart ist in Kanada am bekanntesten?
+Welche Sportart wird bei der Tour de France ausgetragen?
+Welche Sportart betreibt man auf einer Halfpipe im Schnee?
+Welche Kampfkunst stammt aus dem Shaolin-Kloster?
+Welche Sportart betreibt Dirk Nowitzki?
+Welche Sportart ist typisch für Schottland und wird auf Eis gespielt?
+Welche Sportarten gehören zur Leichtathletik?
+Welche Sportart ist in Brasilien am beliebtesten?
+Welche Sportart betreibt man mit einem Kanu im Wildwasser?
+Welche Sportart verbindet Reiten mit Hindernissen?
+In welcher Sportart gewann Michael Phelps viele Goldmedaillen?
+Welche Sportart wird mit einem Schläger und einem kleinen Ball an einer Platte gespielt?
+Welche Sportart ist in Australien sehr verbreitet und ähnelt Rugby?
+Welche Sportart betreibt man an Kletterwänden?
+Welche Sportart wird auf Pferden mit Schlägern gespielt?
+Welche Sportart betreibt man im Fitnessstudio mit Hanteln?
+Welche Sportart wird in Frankreich mit Metallkugeln gespielt?
+Welche Sportart wird beim E-Sport am häufigsten gespielt?
+Welche Sportart betreibt Mikaela Shiffrin?
+Welche Sportart ist in Österreich im Winter am wichtigsten?
+Welche Sportart wird mit einem Bumerang ausgeübt?
+Welche Sportart wird beim Super Bowl gespielt?
+Welche Sportart betreibt man auf einem Brett mit Segel?
+Welche Sportart hat Usain Bolt berühmt gemacht?
+Nenne eine Sportart, die man allein im Wald ausüben kann.
+
+# ENT_SUBSTANCE
+Woraus besteht Wasser chemisch?
+Welches Gas atmen Pflanzen aus?
+Aus welchem Material besteht ein Diamant?
+Welches Metall ist flüssig bei Raumtemperatur?
+Woraus wird Glas hergestellt?
+Welcher Stoff macht Chilis scharf?
+Welches Gas ist in Luftballons, die nach oben steigen?
+Aus welchem Stoff bestehen Fingernägel?
+Welcher Rohstoff wird für Plastik verwendet?
+Welches Metall leitet Strom am besten?
+Woraus besteht Beton?
+Welcher Stoff ist in Kaffee für die Wachheit verantwortlich?
+Welches Element ist das häufigste im Universum?
+Aus welchem Material sind Euro-Münzen?
+Welcher Stoff wird beim Brot backen zum Aufgehen verwendet?
+Woraus besteht Bronze?
+Welches Gas verursacht den Treibhauseffekt hauptsächlich?
+Welcher Stoff gibt Tomaten ihre rote Farbe?
+Aus welchem Material bestehen Akkus von Smartphones meistens?
+Welcher Stoff ist in Bier für den Rausch verantwortlich?
+Welches Metall wird für Flugzeuge verwendet, weil es leicht ist?
+Woraus besteht Porzellan?
+Welche Säure ist im Magen?
+Welcher Stoff macht Knochen hart?
+Woraus wird Papier hergestellt?
+Welches Material wird für Solarzellen verwendet?
+Welches Gas riecht nach faulen Eiern?
+Woraus besteht Edelstahl?
+Welcher Stoff ist in Milch für Laktoseintoleranz verantwortlich?
+Aus welchem Stoff bestehen Spinnweben?
+Welches radioaktive Element wird in Kernkraftwerken genutzt?
+Woraus besteht Sand?
+Welcher Stoff kommt in Zahnpasta gegen Karies vor?
+Welches Edelgas wird in Leuchtreklamen verwendet?
+Woraus besteht ein Gummireifen?
+Welcher Stoff macht Zitronen sauer?
+Aus welchem Material besteht die Freiheitsstatue?
+Welches Mineral ist im Salz?
+Woraus besteht Mörtel?
+Welches Material ist besonders feuerfest?
+Welcher Stoff ist in Mohnblumen und Schmerzmitteln enthalten?
+Woraus besteht Asphalt?
+Welcher Stoff bildet die Ozonschicht?
+Welches Metall wird für Kabel am häufigsten genutzt?
+Nenne den Hauptbestandteil von Erdgas.
+
+# ENT_SYMBOL
+Was ist das Symbol für Frieden?
+Welches Symbol steht für den Euro?
+Was ist das Symbol der Olympischen Spiele?
+Was ist das Zeichen für Recycling?
+Welches Symbol hat die Partei Bündnis 90/Die Grünen?
+Was ist das Symbol für Unendlichkeit?
+Welches Zeichen verwendet man für E-Mail-Adressen?
+Welches Symbol steht auf der Flagge von Kanada?
+Was ist das Symbol des Roten Kreuzes?
+Welches Zeichen steht für Copyright?
+Welches Symbol hat die Marke Apple?
+Welches Symbol steht für den Dollar?
+Welches Symbol steht für radioaktive Strahlung?
+Welches Zeichen benutzt man in sozialen Netzwerken für Schlagworte?
+Was ist das Symbol der Gerechtigkeit?
+Welches Symbol hat die Marke Lacoste?
+Welches Symbol kennzeichnet Bio-Lebensmittel in der EU?
+Welches Symbol hat das Christentum?
+Was ist das Zeichen für Männer auf Toiletten?
+Welches Symbol hat Nike als Logo?
+Welches Zeichen steht für Prozent?
+Was ist das Symbol des Islam?
+Welches Symbol steht für Barrierefreiheit?
+Welches Zeichen benutzt man für das Wurzelziehen?
+Welches Symbol ist auf dem Wappen von Berlin?
+Welches Symbol hat die Europäische Union auf ihrer Flagge?
+Welches Zeichen steht für Gleichberechtigung der Geschlechter?
+Was ist das Symbol für den Buddhismus?
+Welches Emoji wird am häufigsten verwendet?
+Welches Symbol hat Mercedes-Benz?
+Welches Zeichen steht für das Pfund Sterling?
+Was ist das Symbol der LGBTQ-Bewegung?
+Welches Verkehrszeichen bedeutet Vorfahrt achten?
+Welches Symbol hat die Marke Shell?
+Welches Zeichen steht am Anfang einer Notenzeile für hohe Töne?
+Welches Symbol steht für Bluetooth?
+Was ist das Symbol für Liebe?
+Welches Zeichen steht für einen Biohazard?
+Welches Symbol zeigt die Flagge der Türkei?
+Was ist das chinesische Symbol für Gleichgewicht?
+Welches Symbol hat die Firma Twitter früher verwendet?
+Welches Satzzeichen drückt einen Ausruf aus?
+Welches Symbol steht auf der Flagge Israels?
+Was ist das Symbol für Gift auf Flaschen?
+Nenne das Symbol, das auf einer Fahrradstraße aufgemalt ist.
+
+# ENT_TECHNIQUE
+Mit welcher Methode werden Kartoffeln haltbar gemacht?
+Welche Technik nutzt man beim Fotografieren von Sternen?
+Wie heißt die Methode, mit der man schnell lernt?
+Welche Maltechnik verwendete Claude Monet?
+Mit welchem Verfahren wird Leder gegerbt?
+Welche Methode wird zur Altersbestimmung von Fossilien genutzt?
+Welche Technik benutzt man beim Kraulschwimmen?
+Mit welcher Methode entwickelt man Software agil?
+Welche Atemtechnik hilft gegen Stress?
+Mit welchem Verfahren wird Milch haltbar gemacht?
+Welche Technik nutzt man beim Klettern zum Sichern?
+Welche Methode verwenden Polizisten bei Verhören?
+Mit welchem Verfahren wird Stahl gehärtet?
+Welche Lerntechnik nutzt Karteikarten?
+Welche Technik verwendet ein Barista für Latte Art?
+Mit welcher Methode wird Wein entalkoholisiert?
+Welche Operationstechnik ist minimalinvasiv?
+Welche Methode hilft beim Zeitmanagement mit 25-Minuten-Intervallen?
+Mit welchem Verfahren werden Fotos digital bearbeitet?
+Welche Technik nutzen Judokas, um den Gegner zu werfen?
+Mit welcher Methode baut man Häuser besonders energieeffizient?
+Welche Technik verwendet man beim Sushi rollen?
+Welche Methode hilft beim Einschlafen?
+Mit welchem Verfahren wird Kaffee entkoffeiniert?
+Welche Druckmethode erfand Johannes Gutenberg?
+Welche Technik nutzen Maler für Wandbilder auf frischem Putz?
+Mit welcher Methode reinigt man Abwasser?
+Welche Taktik machte Jürgen Klopp im Fußball bekannt?
+Welche Technik nutzt man beim Skifahren im Tiefschnee?
+Mit welchem Verfahren kann man DNA vervielfältigen?
+Welche Methode der Verhütung ist am sichersten?
+Welche Verhandlungstechnik nutzt man im Harvard-Konzept?
+Mit welcher Technik werden Tattoos entfernt?
+Welche Methode verwendet man zur Wettervorhersage?
+Welche Kochtechnik gart Fleisch im Vakuum?
+Mit welcher Methode werden Bienen überwintert?
+Welche Technik wendet man bei der Herz-Lungen-Wiederbelebung an?
+Welche Methode nutzt die Wissenschaft, um Hypothesen zu prüfen?
+Mit welchem Verfahren wird Gold aus Erz gewonnen?
+Welche Programmiertechnik ruft eine Funktion in sich selbst auf?
+Welche Technik nutzt man beim Origami?
+Mit welcher Methode werden Bilder in der Medizin ohne Strahlung erzeugt?
+Welche Trainingsmethode wechselt kurze intensive Phasen mit Pausen ab?
+Welche Technik verwenden Hacker beim Phishing?
+Nenne eine Methode, mit der man Gemüse fermentiert.
+
+# ENT_TERM
+Wie sagt man auf Englisch "Gesundheit" nach dem Niesen?
+Wie nennt man ein Brötchen in Bayern?
+Wie heißt Kartoffel auf Österreichisch?
+Wie nennt man einen Menschen, der kein Fleisch isst?
+Wie sagt man auf Französisch "Danke"?
+Wie nennt man eine Gruppe von Krähen?
+Wie heißt der Fachbegriff für Angst vor Spinnen?
+Wie nennt man einen männlichen Schwan?
+Wie sagt man in der Schweiz zu einem Fahrrad?
+Wie nennt man jemanden, der Briefmarken sammelt?
+Wie heißt das Gegenteil von Inflation?
+Wie nennt man die Angst vor engen Räumen?
+Was ist das englische Wort für Handy?
+Wie nennt man ein Junges vom Pferd?
+Wie heißt der Fachbegriff für Sonnenbrand?
+Wie nennt man die Wissenschaft von den Pilzen?
+Wie sagt man in Berlin zu einem Pfannkuchen?
+Wie nennt man ein Wort, das vorwärts und rückwärts gleich gelesen wird?
+Wie heißt der Begriff für ein Jahr mit 366 Tagen?
+Wie sagt man auf Italienisch "Guten Morgen"?
+Wie nennt man einen Arzt für Kinder?
+Wie heißt das Fachwort für Kurzsichtigkeit?
+Wie nennt man eine Person, die Bücher liebt?
+Wie sagt man auf Spanisch "Prost"?
+Wie nennt man die Angst vor dem Fliegen?
+Wie nennt man die Tochter des Bruders?
+Wie nennt man ein Wort mit gleicher Bedeutung?
+Wie sagt man in Österreich zu Sahne?
+Wie nennt man die Lehre von den Vögeln?
+Wie heißt der Begriff für einen Text, der Personen lächerlich macht?
+Wie nennt man ein Weibchen vom Reh?
+Wie sagt man auf Englisch "Feierabend"?
+Wie heißt das Fachwort für Bluthochdruck?
+Wie nennt man jemanden, der nicht an Gott glaubt?
+Wie sagt man auf Japanisch "Danke"?
+Wie nennt man ein Junges vom Hund?
+Welches Wort benutzen Jugendliche heute statt "cool"?
+Wie heißt ein anderes Wort für Computer?
+Wie nennt man jemanden, der in der Nacht nicht schlafen kann?
+Wie sagt man auf Niederländisch "Tschüss"?
+Wie nennt man die Lehre vom Wein?
+Wie heißt der Begriff für Heimweh in Portugal?
+Wie nennt man einen Sammler von Münzen?
+Wie heißt das Gegenteil von Zenit?
+Nenne den Fachbegriff für Haarausfall.
+
+# ENT_VEHICLE
+Welches Auto fuhr James Bond in Goldfinger?
+Welches Flugzeug war das erste Überschall-Passagierflugzeug?
+Wie hieß das Raumschiff von Captain Kirk?
+Welche Züge fahren in Deutschland am schnellsten?
+Welches Schiff ist 1912 gesunken?
+Welches Auto wurde in der DDR am häufigsten gefahren?
+Welche Rakete brachte Menschen zum Mond?
+Welches Fahrzeug nutzt die Feuerwehr für hohe Gebäude?
+Welches Motorrad ist ein Klassiker von Harley-Davidson?
+Welcher Zug fährt durch den Eurotunnel?
+Welches U-Boot ist in einem bekannten deutschen Film zu sehen?
+Welches Auto ist das Batmobil?
+Welche Straßenbahn fährt in San Francisco auf Hügeln?
+Welches Fahrzeug benutzt der Papst bei öffentlichen Auftritten?
+Welcher Bus ist in London ein Wahrzeichen?
+Welches Luftschiff verunglückte 1937 in Lakehurst?
+Welches Flugzeug benutzt der US-Präsident?
+Welcher Lkw-Hersteller kommt aus Schweden?
+Welches Fahrzeug fährt auf dem Mars?
+Welches Schiff segelte Charles Darwin um die Welt?
+Welches Auto fährt Mr. Bean?
+Welches Fahrzeug war im Film Zurück in die Zukunft eine Zeitmaschine?
+Welcher Hubschrauber wird für die Luftrettung in Deutschland eingesetzt?
+Welcher Roller ist typisch für Italien?
+Welches Raumschiff von SpaceX transportiert Astronauten?
+Welches Auto war der erste Wagen mit Benzinmotor?
+Welche Fähre fährt von Kiel nach Oslo?
+Welches Verkehrsmittel hängt in Wuppertal an Schienen?
+Welches Kettenfahrzeug wird in der Landwirtschaft benutzt?
+Welches Auto von VW wurde über 21 Millionen Mal gebaut?
+Welches Schiff ist das größte Kreuzfahrtschiff der Welt?
+Welcher Panzer wird von der Bundeswehr eingesetzt?
+Welches Fahrzeug fährt im Film Cars die Hauptrolle?
+Welches Flugzeug baute die Firma Boeing als Jumbo-Jet?
+Welcher Zug fährt durch die Schweizer Alpen als Panoramabahn?
+Welches Fahrzeug benutzt man auf Golfplätzen?
+Welches Rennauto fuhr Michael Schumacher bei Ferrari?
+Welches Fahrrad hat drei Räder?
+Welches Segelschiff dient der Marine als Schulschiff?
+Welches Fahrzeug benutzt die Polizei in Venedig?
+Welches Auto ist das erste in Serie gebaute Elektroauto von BMW?
+Welcher Schlitten wird im Wintersport mit vier Personen gefahren?
+Welches Raumfahrzeug konnte wie ein Flugzeug landen?
+Welche Kutsche nutzt die britische Königsfamilie bei Krönungen?
+Nenne ein Fahrzeug, das sowohl an Land als auch im Wasser fährt.
+
+# ENT_WORD
+Welches Wort ist das längste im Duden?
+Welche Wörter reimen sich auf Haus?
+Welches Wort wurde 2023 zum Wort des Jahres gewählt?
+Welches Wort beginnt mit Q und hat kein U danach?
+Welches deutsche Wort wird im Englischen häufig verwendet?
+Welche Wörter sind Palindrome?
+Welches Wort hat die meisten Bedeutungen im Deutschen?
+Welche Wörter stehen am Anfang der Bibel?
+Welches Wort ist das Jugendwort des Jahres 2023?
+Welcher Satz steht über dem Eingang des Bundestags?
+Welche Wörter enthalten alle Vokale?
+Welches Wort sagte Neil Armstrong als erstes auf dem Mond?
+Welches Wort hat drei gleiche Buchstaben hintereinander?
+Welche Worte standen auf dem Tor von Auschwitz?
+Welches Wort wird im Deutschen am häufigsten verwendet?
+Welche Wörter sind das Motto der Französischen Republik?
+Welches Wort ist das Unwort des Jahres 2020?
+Welches Wort auf -ung ist besonders lang?
+Welches Wort ist das kürzeste im Deutschen?
+Welche Worte sprach John F. Kennedy in Berlin?
+Welches Wort hat kein Reimwort im Deutschen?
+Welches Wort ist das schönste deutsche Wort laut einer Umfrage?
+Welche Wörter stehen auf der Rückseite der Ein-Dollar-Note?
+Welche Worte beginnen das Vaterunser?
+Welches Wort wird in Bayern zur Begrüßung gesagt?
+Welche Wörter hat das Deutsche aus dem Französischen übernommen?
+Welches Wort benutzt man in Norddeutschland zu jeder Tageszeit als Gruß?
+Welcher Satz beginnt das Grundgesetz in Artikel 1?
+Welche Wörter sind im Deutschen Lehnwörter aus dem Arabischen?
+Welches Wort hat die meisten Konsonanten am Stück?
+Welcher Satz enthält alle Buchstaben des Alphabets?
+Welches Wort ist das Wort des Jahres 2015?
+Welche Wörter werden am häufigsten falsch geschrieben?
+Welches Wort sagt Hamlet in seinem bekannten Monolog zuerst?
+Welche Wörter stehen auf dem Siegestor in München?
+Welches Wort benutzen Seeleute als Zustimmung?
+Welches Zauberwort öffnet in Ali Baba die Höhle?
+Welche Worte stehen am Ende eines Gebets?
+Welches Wort hat im Deutschen die meisten Silben?
+Welche Wörter sind typische Füllwörter?
+Welches Wort ist auf vielen Ortsschildern in Wales sehr lang?
+Welche Worte rief Archimedes in der Badewanne?
+Welches Wort sagt man beim Skat, wenn man nicht reizen will?
+Welches Schimpfwort ist in Berlin am typischsten?
+Nenne ein Wort, das man vorwärts und rückwärts gleich liest.

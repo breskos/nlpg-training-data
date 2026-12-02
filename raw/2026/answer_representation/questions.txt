@@ -1,0 +1,414 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+# FACT = kurze Einzelantwort, LIST = Aufzählung mehrerer Elemente, PARAGRAPH = erklärender Fließtext.
+
+# FACT
+Wie heißt die Hauptstadt von Portugal?
+Wann wurde die Bundesrepublik gegründet?
+Wer schrieb "Die Blechtrommel"?
+Wie hoch ist der Kölner Dom?
+Welche Währung hat Polen?
+Wie viele Einwohner hat Leipzig?
+In welchem Jahr fiel die Berliner Mauer?
+Wer ist der Bundespräsident von Deutschland?
+Wie weit ist der Mond von der Erde entfernt?
+Welche Farbe hat ein Smaragd?
+Wie lautet die Vorwahl von Frankreich?
+Wer hat das Telefon erfunden?
+Welches ist das größte Organ des Menschen?
+Wie viel kostet ein Deutschlandticket?
+Wann ist der Tag der Deutschen Einheit?
+Wo liegt die Zugspitze?
+Wie schnell ist ein Gepard?
+Welcher Fluss fließt durch Wien?
+Wie heißt der Erfinder des Buchdrucks?
+Wie alt wurde Goethe?
+Welches Land hat die meisten Einwohner?
+Was ist die chemische Formel von Wasser?
+Wer gewann die Fußball-WM 2014?
+Wie lange dauert ein Basketballspiel in der NBA?
+Bei welcher Temperatur siedet Wasser?
+Wie heißt der längste Fluss Deutschlands?
+Wer war der erste Mensch im Weltall?
+Wie schwer ist ein Blauwal?
+Welche Postleitzahl hat Weimar?
+In welcher Stadt wurde Beethoven geboren?
+Wie heißt der aktuelle Trainer der deutschen Fußballnationalmannschaft?
+Wofür steht die Abkürzung UNO?
+Welche Sprache spricht man in Brasilien?
+Wie hoch ist der Mindestlohn in Deutschland?
+Wann wurde Wikipedia gegründet?
+Welches Tier ist das Wappentier von Bayern?
+Wie viele Tasten hat ein Klavier?
+Welcher Planet ist der größte im Sonnensystem?
+Wer malte "Die Sternennacht"?
+Wie heißt der Regierungschef von Österreich?
+Wie viel Prozent der Erde sind mit Wasser bedeckt?
+Welcher Berg ist der höchste in Afrika?
+Wann beginnt der Sommer astronomisch?
+Wie lautet die Abkürzung für Kilogramm?
+Was ist das chemische Symbol für Eisen?
+Wer komponierte "Die Zauberflöte"?
+Wie viele Spieler hat eine Handballmannschaft auf dem Feld?
+In welchem Bundesland liegt Rostock?
+Welches Instrument spielte Jimi Hendrix?
+Wie lange war Angela Merkel Bundeskanzlerin?
+Wie groß ist das Saarland?
+Wer hat die Firma Apple gegründet?
+Welche Religion ist in Thailand vorherrschend?
+Wie heißt das Raumschiff in "Raumschiff Enterprise"?
+Wann starb Albert Einstein?
+Wie heißt die größte Insel der Welt?
+Welche Partei stellt den Ministerpräsidenten in Sachsen?
+Wie viel wiegt ein Liter Wasser?
+Wer erfand die Glühbirne?
+Wie heißt die Hauptstadt von Kanada?
+Welche Telefonnummer hat die Feuerwehr in Deutschland?
+Was ist der höchste Berg Europas?
+Wie viele Bundesländer hat Österreich?
+Wer schrieb "Romeo und Julia"?
+Wie tief ist der Bodensee an seiner tiefsten Stelle?
+In welchem Jahr endete der Zweite Weltkrieg in Europa?
+Welcher Verein spielt in der Allianz Arena?
+Wie heißt der Sohn von Zeus, der für seine Stärke bekannt ist?
+Wie schnell darf man auf der Landstraße fahren?
+Welches Gas atmen Menschen aus?
+Wer war der erste Bundeskanzler?
+Wie lang ist die Donau?
+Wo befindet sich der Sitz der Europäischen Kommission?
+Welches Element hat die Ordnungszahl 1?
+Wer spielt die Hauptrolle in "Barbie" von 2023?
+Wie viel Liter Blut hat ein Erwachsener?
+Was kostet ein Briefporto für eine Postkarte?
+Welches Land gewann den Eurovision Song Contest 2010?
+Wie heißt der Präsident von Frankreich?
+Wann wurde das Grundgesetz unterzeichnet?
+Wie viele Einwohner hat Deutschland?
+Wer hat die Relativitätstheorie entwickelt?
+Welcher See ist der größte in Deutschland?
+Wie heißt die Hauptfigur in "Momo"?
+In welchem Land liegt Kapstadt?
+Wie viele Zähne hat ein Hai im Laufe seines Lebens?
+Welcher Monat hat 28 Tage?
+Wie lautet der Vorname von Einstein?
+Wer ist der Autor von "Der Process"?
+Wie heißt die Währung von Japan?
+Wie viele Minuten hat eine Stunde?
+Wann ist Heiligabend?
+Welcher Wochentag war der 9. November 1989?
+Wie hoch ist der Berliner Fernsehturm?
+Wie heißt der Hund von Tim und Struppi?
+Wer ist der Gründer von Amazon?
+Welche Blutgruppe ist die häufigste in Deutschland?
+Wie heißt die Nationalhymne von Frankreich?
+Welche Stadt ist die Hauptstadt von Hessen?
+Wie viel Gramm hat ein Pfund?
+Wer war Bundeskanzler während der Wiedervereinigung?
+Welches Organ produziert Galle?
+Wie heißt das höchste Gebäude der Welt?
+Wann ist Valentinstag?
+Wie heißt der Mann von Marge Simpson?
+Wie viele Planeten hat das Sonnensystem?
+Welche Uhrzeit ist es in New York, wenn es in Berlin 12 Uhr ist?
+Wie heißt der größte Hafen Deutschlands?
+Welche Form hat die Erde?
+Wer hat die erste Mondlandung kommentiert?
+Wie viel kostet eine Maß auf dem Oktoberfest 2024?
+Welches Jahr ist ein Schaltjahr: 2024 oder 2025?
+Wie alt ist der älteste lebende Mensch?
+Wie heißt der höchste Wasserfall in Deutschland?
+Welcher Buchstabe kommt nach dem K?
+Wer gewann die erste Staffel von "Deutschland sucht den Superstar"?
+Wie viel Grad hat ein rechter Winkel?
+Was ist die Hauptstadt von Australien?
+Wann öffnet der Dresdner Striezelmarkt?
+Wie heißt der Bürgermeister von Hamburg?
+Welche Nummer hatte Michael Jordan bei den Chicago Bulls?
+Wie heißt die längste Brücke Deutschlands?
+Wie viele Sterne hat die Flagge der EU?
+Welche Schuhgröße hat ein durchschnittlicher Mann?
+Wer war der Lehrer von Alexander dem Großen?
+Wie heißt das Pferd von Pippi Langstrumpf?
+Was ist die Quadratwurzel aus 144?
+Wann wurde das Auto erfunden?
+Wo wurde Martin Luther geboren?
+Wie viele Sekunden hat ein Tag?
+Wie heißt der Kanzlerkandidat der CDU 2025?
+Welche Farbe hat die Flagge von Irland in der Mitte?
+In welchem Ozean liegt Madagaskar?
+Wer ist der Schöpfer von Micky Maus?
+Wie viele Kalorien hat eine Banane?
+
+# LIST
+Welche Länder grenzen an Deutschland?
+Welche Planeten gibt es im Sonnensystem?
+Welche Zutaten braucht man für einen Pfannkuchen?
+Welche Bundesländer hat Deutschland?
+Welche Filme hat Christopher Nolan gedreht?
+Was sind die sieben Weltwunder der Antike?
+Welche Instrumente gehören zu einem Orchester?
+Welche Symptome hat eine Grippe?
+Welche Parteien sitzen im Bundestag?
+Welche Bücher hat Erich Kästner geschrieben?
+Welche Sehenswürdigkeiten gibt es in Dresden?
+Welche Sprachen werden in der Schweiz gesprochen?
+Welche Vitamine gibt es?
+Welche Mitglieder hatten die Beatles?
+Welche Hunderassen sind für Familien geeignet?
+Welche Gemüsesorten kann man im Winter ernten?
+Welche Organe hat der Mensch?
+Welche Programmiersprachen sollte man heute lernen?
+Was sind die Nebenwirkungen von Ibuprofen?
+Welche Städte haben mehr als eine Million Einwohner in Deutschland?
+Welche Spieler standen im WM-Finale 2014 für Deutschland auf dem Platz?
+Welche Unterlagen braucht man für einen Reisepass?
+Welche Nobelpreisträger kommen aus Deutschland?
+Welche Alben hat Rammstein veröffentlicht?
+Welche Dinosaurier lebten in der Kreidezeit?
+Welche Inseln gehören zu den Kanaren?
+Welche Länder gehören zur NATO?
+Was braucht man zum Camping?
+Welche Sportarten sind olympisch?
+Welche Edelgase gibt es?
+Welche Gewürze gehören in ein Curry?
+Welche Rechte haben Mieter in Deutschland?
+Welche Opern hat Verdi komponiert?
+Welche Flüsse fließen durch Deutschland?
+Welche Kontinente gibt es?
+Welche Bundeskanzler hatte Deutschland bisher?
+Was sind die Vorteile von Elektroautos?
+Welche Apps braucht man auf einem neuen Smartphone?
+Welche Tiere leben im Regenwald?
+Welche Kinderkrankheiten gibt es?
+Welche Märchen haben die Brüder Grimm gesammelt?
+Welche Monde hat der Jupiter?
+Was gehört in einen Erste-Hilfe-Kasten?
+Welche Künstler gehörten zum Expressionismus?
+Welche Zeitformen gibt es im Deutschen?
+Welche Staffeln von "Stranger Things" gibt es?
+Welche Länder liegen in Südamerika?
+Welche Pflanzen sind giftig für Hunde?
+Welche Feiertage gibt es in Bayern?
+Welche Lebensmittel enthalten viel Eisen?
+Welche Präsidenten hatten die USA im 20. Jahrhundert?
+Welche Museen gibt es auf der Berliner Museumsinsel?
+Welche Möglichkeiten gibt es, Strom zu sparen?
+Welche Universitäten gibt es in München?
+Welche Fächer gehören zu den MINT-Fächern?
+Was sind typische Fehler beim Bewerbungsgespräch?
+Welche Zutaten hat ein klassischer Caesar Salad?
+Welche Satzzeichen gibt es?
+Welche Teams spielen in der Bundesliga?
+Welche Mittel helfen gegen Erkältung?
+Welche Wüsten gibt es auf der Erde?
+Welche Werke hat Schiller geschrieben?
+Welche Arten von erneuerbaren Energien gibt es?
+Welche Länder haben den Euro?
+Welche Cocktails kann man mit Gin mixen?
+Welche Sternzeichen gibt es?
+Welche Bauwerke stehen auf der UNESCO-Welterbeliste in Deutschland?
+Welche Säugetiere leben im Meer?
+Welche Superhelden gehören zu den Avengers?
+Welche Gründe gibt es für Haarausfall?
+Was sind die Bestandteile einer Zelle?
+Welche Weinsorten kommen aus Franken?
+Welche Schritte gehören zu einer Steuererklärung?
+Welche Brettspiele eignen sich für zwei Personen?
+Welche Folgen hat der Klimawandel?
+Welche Bücher sollte man gelesen haben?
+Welche Kleidungsstücke braucht man für eine Skireise?
+Welche Komponenten hat ein Computer?
+Welche Inseln liegen in der Ostsee?
+Welche Weltmeister in der Formel 1 kommen aus Deutschland?
+Welche Grundrechte stehen im Grundgesetz?
+Welche Rohstoffe werden in Afrika abgebaut?
+Welche Vogelarten kann man im Garten beobachten?
+Welche Musicals laufen in Hamburg?
+Welche Phasen hat der Mond?
+Welche Lieder hat Herbert Grönemeyer geschrieben?
+Welche Länder hat Alexander der Große erobert?
+Welche Stadtteile hat Berlin?
+Welche Schwimmstile gibt es?
+Welche Medikamente darf man in der Schwangerschaft nehmen?
+Welche Programmiersprachen basieren auf C?
+Was sind die Hauptstädte der skandinavischen Länder?
+Welche Kirchen gibt es in Köln?
+Welche Obstsorten wachsen in Deutschland?
+Welche Ministerien gibt es in der Bundesregierung?
+Welche Fehler macht man oft beim Joggen?
+Welche Tänze gehören zum Standardtanz?
+Welche Mitglieder hat die G20?
+Welche Romane hat Jane Austen geschrieben?
+Welche Gase gibt es in der Atmosphäre?
+Welche Feste feiert man im Judentum?
+Welche Sorten Käse kommen aus Frankreich?
+Welche Sportler haben die meisten Olympiamedaillen gewonnen?
+Welche Berufe gibt es im Krankenhaus?
+Welche Wege gibt es, eine Sprache zu lernen?
+Welche Zutaten braucht man für Tiramisu?
+Welche Bands kommen aus Hamburg?
+Welche Arten von Wolken gibt es?
+Welche Bäume wachsen im Schwarzwald?
+Welche Länder liegen am Mittelmeer?
+Welche Kriterien muss eine Masterarbeit erfüllen?
+Welche Folgen hatte der Dreißigjährige Krieg?
+Welche Erfindungen stammen aus Deutschland?
+Welche Gedichte hat Rilke geschrieben?
+Welche Elemente gehören zu den Metallen?
+Was sind die Vor- und Nachteile von Homeoffice?
+Welche Filme gewannen den Oscar als bester Film in den letzten zehn Jahren?
+Welche Tierarten sind in Deutschland ausgestorben?
+Welche Monate haben 31 Tage?
+Welche Pokémon gibt es in der ersten Generation?
+Welche Arten von Nudeln gibt es?
+Welche Dokumente braucht man für eine Hochzeit in Deutschland?
+Welche Sinne hat der Mensch?
+Welche Probleme gibt es bei der Energiewende?
+Nenne mir alle Bundespräsidenten seit 1949.
+Zähl die Zutaten für ein Wiener Schnitzel auf.
+Liste die Nachbarländer von Österreich auf.
+Gib mir eine Übersicht über die Zeitzonen in den USA.
+Was kann man an einem Wochenende in Leipzig unternehmen?
+Welche Optionen habe ich nach dem Abitur?
+Welche Bücher hat Cornelia Funke geschrieben?
+Welche Gebirge gibt es in Deutschland?
+Welche Tiere sind Säugetiere, obwohl sie Eier legen?
+
+# PARAGRAPH
+Was ist Demokratie?
+Wie funktioniert eine Wärmepumpe?
+Warum ist der Himmel blau?
+Wer war Rosa Luxemburg?
+Was ist ein schwarzes Loch?
+Wie entsteht ein Regenbogen?
+Warum gibt es Jahreszeiten?
+Wie funktioniert das deutsche Wahlsystem?
+Was ist der Unterschied zwischen Wetter und Klima?
+Wie funktioniert ein Elektromotor?
+Was versteht man unter Inflation?
+Wer ist Greta Thunberg?
+Wie entstand das Universum?
+Warum fiel die Berliner Mauer?
+Was ist Künstliche Intelligenz?
+Wie funktioniert eine Impfung?
+Wie backt man ein Brot?
+Was passierte bei der Reformation?
+Wie funktioniert das Internet?
+Was ist die Relativitätstheorie?
+Warum schlafen Menschen?
+Wer war Konrad Adenauer?
+Wie entsteht Krebs?
+Was ist Photosynthese?
+Warum ist Rauchen ungesund?
+Wie wird man Pilot?
+Was ist Bitcoin?
+Wie funktioniert ein Kernkraftwerk?
+Was bedeutet Nachhaltigkeit?
+Warum gibt es Krieg?
+Wer war Kleopatra?
+Wie funktioniert das menschliche Gedächtnis?
+Was ist Quantenphysik?
+Wie entstehen Erdbeben?
+Was ist der Brexit?
+Wie verläuft eine Schwangerschaft?
+Was ist eine Depression?
+Warum sterben Bienen?
+Wie funktioniert die Börse?
+Was ist Föderalismus?
+Wie entstand die Europäische Union?
+Wer ist Taylor Swift?
+Was ist Gentrifizierung?
+Wie funktioniert ein Smartphone?
+Warum ist das Meer salzig?
+Was war die Industrielle Revolution?
+Wie funktioniert die gesetzliche Krankenversicherung?
+Was ist eine Blockchain?
+Wie entsteht ein Gewitter?
+Warum ist Schlaf wichtig?
+Wer war Nikola Tesla?
+Wie funktioniert ein Flugzeug?
+Was ist Existenzialismus?
+Wie kann man eine Panikattacke beschreiben?
+Was ist das Bauhaus?
+Warum ist die Banane krumm?
+Wie funktioniert GPS?
+Was passiert im Körper beim Fasten?
+Was ist der Treibhauseffekt?
+Wie wurde Rom gegründet?
+Wer war Johann Sebastian Bach?
+Wie funktioniert eine Brennstoffzelle?
+Was ist die Soziale Marktwirtschaft?
+Warum gibt es Ebbe und Flut?
+Wie läuft ein Gerichtsprozess in Deutschland ab?
+Was ist Achtsamkeit?
+Wie entsteht Wein?
+Was war der Kalte Krieg?
+Wie funktioniert ein Kühlschrank?
+Was ist eine Allergie?
+Wer war Sophie Scholl?
+Warum haben Zebras Streifen?
+Wie funktioniert Machine Learning?
+Was ist Stoizismus?
+Wie entstehen Wolken?
+Was ist die Gewaltenteilung?
+Wie funktioniert eine Solarzelle?
+Was ist Jazz?
+Warum ist der Mars rot?
+Wie entstand das Leben auf der Erde?
+Was macht ein Notar?
+Wie funktioniert ein Hybridauto?
+Was ist eine Pandemie?
+Wer war Hannah Arendt?
+Wie verdaut der Mensch Nahrung?
+Was ist der Unterschied zwischen Viren und Bakterien?
+Warum wurde die Mauer gebaut?
+Wie funktioniert die Rentenversicherung?
+Was ist Minimalismus?
+Wie wird Strom erzeugt?
+Was ist Impressionismus?
+Warum gähnt man?
+Wie funktioniert die Bundesversammlung?
+Was ist Datenschutz?
+Wie entsteht ein Vulkan?
+Wer war Marie Curie?
+Was ist das Immunsystem?
+Wie funktioniert ein Navi?
+Was war die Weimarer Republik?
+Warum altern Menschen?
+Wie funktioniert Verschlüsselung?
+Was ist Burnout?
+Wie entsteht ein Hurrikan?
+Was ist Kapitalismus?
+Wie funktioniert der Euro-Rettungsschirm?
+Wer ist Elon Musk?
+Was ist der Golfstrom?
+Wie lernt ein Kind sprechen?
+Was ist ein Algorithmus?
+Warum fliegen Zugvögel nach Süden?
+Wie entsteht Schimmel?
+Was ist Homöopathie?
+Wie funktioniert ein Aktienfonds?
+Was ist Ironie?
+Wie funktioniert die Fotosynthese bei Algen?
+Was war der Holocaust?
+Wie funktioniert ein 3D-Drucker?
+Was ist Biodiversität?
+Wie entstehen Polarlichter?
+Wer war Friedrich der Große?
+Was ist eine Hypothek?
+Wie funktioniert Bluetooth?
+Was ist Resilienz?
+Warum regnet es?
+Wie funktioniert ein Sprachmodell wie ChatGPT?
+Was ist der Unterschied zwischen Katholiken und Protestanten?
+Wie wird Schokolade hergestellt?
+Was ist Lobbyismus?
+Wie funktioniert das Gehör?
+Was ist eine Supernova?
+Erkläre mir den Unterschied zwischen Bundestag und Bundesrat.
+Beschreibe, wie man einen Mietvertrag kündigt.
+Erzähl mir etwas über die Geschichte von Dresden.
+Wie funktioniert Kurzarbeit?
+Was ist eine Midlife-Crisis?
+Was steckt hinter dem Begriff Work-Life-Balance?
+Wie funktioniert die Schuldenbremse?
+Was ist Dadaismus?

@@ -1,0 +1,518 @@
+# Format: eine Frage pro Zeile; "# LABEL" setzt das Label für alle folgenden Zeilen.
+
+# ENT_ANIMAL
+Welches Tier ist das schnellste an Land?
+Welche Tiere leben in der Antarktis?
+Welches Säugetier kann fliegen?
+Welcher Vogel kann rückwärts fliegen?
+Welches Tier ist das Wappentier von Deutschland?
+Welche Fische leben im Bodensee?
+Welches Tier hat das längste Leben?
+Welche Hunderasse eignet sich für Allergiker?
+Welche Tiere halten Winterschlaf?
+Welches Insekt produziert Honig?
+Welches Tier ist das größte der Welt?
+Welche Raubtiere gibt es in den Alpen?
+Welcher Hund war das erste Lebewesen im Weltall?
+Welches Tier legt die größten Eier?
+Welche Vögel können nicht fliegen?
+Welche Schlangen sind in Deutschland giftig?
+Welches Tier ist das Symbol des WWF?
+Welche Tiere sind in Australien heimisch?
+Welches Haustier ist in Deutschland am beliebtesten?
+Welcher Fisch kann außerhalb des Wassers atmen?
+Welches Tier wechselt seine Farbe zur Tarnung?
+Welche Tiere leben im Wattenmeer?
+Welches Tier gilt als das intelligenteste nach dem Menschen?
+Welche Affenart ist mit dem Menschen am nächsten verwandt?
+Welches Tier ist auf der Flagge von Wales abgebildet?
+Welche Spinne ist die größte der Welt?
+Welches Tier lebt im Schwarzwald und ist vom Aussterben bedroht?
+Was für ein Tier ist Biene Maja?
+Welche Tiere fressen Bambus?
+Welches Tier kann am höchsten springen?
+Welche Wale kann man in der Nordsee beobachten?
+Welches Nutztier gibt die meiste Milch?
+Welches Tier ist der Hauptüberträger von Malaria?
+Welche Eulenarten leben in Mitteleuropa?
+Was für ein Tier ist Nemo im gleichnamigen Film?
+Welches Tier hat drei Herzen?
+Welche Tiere leben in einem Ameisenhaufen außer Ameisen?
+Welcher Vogel ist das Wappentier der USA?
+Welches Tier lebt am tiefsten im Meer?
+Welches Reptil kann am ältesten werden?
+Welche Tiere wurden in Berlin wieder angesiedelt?
+Welches Tier schläft die meisten Stunden am Tag?
+Welche Tiere gelten als Big Five in Afrika?
+Welches Tier wird in Ägypten als heilig verehrt?
+Nenne mir ein Tier, das nachts aktiv ist.
+
+# ENT_BODY
+Welches Organ reinigt das Blut?
+Welcher Knochen ist der längste im menschlichen Körper?
+Welches Organ produziert Insulin?
+Welcher Teil des Gehirns steuert das Gleichgewicht?
+Welches ist das größte Organ des Menschen?
+Welcher Muskel ist der stärkste im Körper?
+Welcher Teil des Auges ist für das Farbsehen zuständig?
+Welches Organ speichert die Galle?
+Welche Drüse reguliert den Stoffwechsel?
+Welcher Knochen ist der kleinste im Körper?
+In welchem Organ findet die Verdauung von Fett hauptsächlich statt?
+Welcher Körperteil wächst ein Leben lang weiter?
+Welches Organ ist beim Herzinfarkt betroffen?
+Welcher Teil der Lunge nimmt den Sauerstoff auf?
+Welche Organe gehören zum Verdauungstrakt?
+Welches Gelenk ist das größte im Körper?
+Welcher Nerv verbindet das Auge mit dem Gehirn?
+Welcher Teil des Ohrs ist für das Gleichgewicht verantwortlich?
+Welche Zähne kommen als letzte?
+Welches Organ filtert Giftstoffe aus dem Körper?
+Welcher Teil der Haut enthält die Schweißdrüsen?
+Welcher Körperteil ist am empfindlichsten für Berührungen?
+Welches Organ produziert rote Blutkörperchen?
+Welche Sehne ist nach einem griechischen Helden benannt?
+Welches Organ kann man spenden, während man noch lebt?
+Welche Wirbel bilden die Halswirbelsäule?
+Welcher Teil des Gehirns ist für das Gedächtnis wichtig?
+Welches Organ liegt hinter dem Magen?
+Welcher Muskel ermöglicht das Atmen?
+Welche Knochen schützen das Herz?
+Was ist das schwerste Organ im Körper?
+Welcher Teil der Zunge schmeckt bitter?
+Welches Organ reguliert den Wasserhaushalt?
+In welchem Körperteil sitzt der Blinddarm?
+Welcher Teil des Körpers produziert Hormone für das Wachstum?
+Welches Organ fehlt Menschen nach einer Splenektomie?
+Welcher Körperteil wird auch Adamsapfel genannt?
+Welche Blutgefäße führen das Blut zum Herzen?
+Welcher Knochen bildet den Oberschenkel?
+Welcher Teil des Darms ist der längste?
+Welches Organ ist beim Sprechen am wichtigsten?
+Welches Gewebe verbindet Muskeln mit Knochen?
+Welcher Teil des Gehirns verarbeitet visuelle Reize?
+Welcher Körperteil ist bei einem Tennisarm betroffen?
+Nenne das Organ, das den Puls erzeugt.
+
+# ENT_COLOR
+Welche Farbe hat die Flagge von Irland?
+Welche Farbe hat ein Smaragd?
+Welche Farben hat die Flagge der Schweiz?
+Welche Farbe entsteht, wenn man Blau und Gelb mischt?
+Welche Farbe hat der Briefkasten der Deutschen Post?
+Welche Farben hat der Regenbogen?
+Welche Farbe trägt der FC Bayern München traditionell?
+Welche Farbe symbolisiert in China Glück?
+Welche Farbe hat das Blut eines Tintenfisches?
+Welche Farbe hat ein reifer Granatapfel?
+Welche Farben hat das Logo von Google?
+Welche Farbe hat die Trauerkleidung in Indien?
+Welche Farbe hat der Hut von Rotkäppchen?
+In welcher Farbe leuchtet ein Polarlicht am häufigsten?
+Welche Farbe hat Chlorophyll?
+Welche Farben hat die Flagge Italiens?
+Welche Farbe hat ein Taxi in New York?
+Welche Farbe hat die Kleidung der Feuerwehr in Deutschland?
+Welche Farbe hatten die Trikots der deutschen Nationalmannschaft 2014?
+Welche Farbe hat ein Flamingo?
+Welche Farbe hat der Planet Neptun?
+Welche Farbe trägt der Papst?
+Welche Farben sind im Wappen von Sachsen?
+In welcher Farbe ist das Schild für Autobahnen in Deutschland?
+Welche Farbe steht in der Politik für die Grünen?
+Welche Farbe hat ein Rubin?
+Welche Farbe bekommt Lackmuspapier in Säure?
+Welche Farbe hat die Karte für einen Platzverweis im Fußball?
+Welche Farbe hat Kupfer, wenn es oxidiert?
+Welche Farbe hat die Haut der Schlümpfe?
+Welche Farbe hat das Trikot des Führenden bei der Tour de France?
+Welche Farben hat die Flagge der Europäischen Union?
+Welche Farbe hat der Himmel bei Sonnenuntergang?
+Welche Farbe hatte das Ford Model T meistens?
+Welche Farbe hat die Brücke Golden Gate?
+Welche Farbe hat ein Eisbär unter seinem Fell?
+In welcher Farbe ist das Logo von Facebook gehalten?
+Welche Farbe hat Lapislazuli?
+Welche Farbe haben Ampeln für Fußgänger, wenn man gehen darf?
+Welche Farbe hat das Kleid von Dorothy im Zauberer von Oz?
+Welche Farbe hat die Zunge einer Giraffe?
+Welche Farbe hat ein Bernstein?
+Welche Farbe hat die Flagge von Japan?
+Welche Farbe entsteht aus Rot und Weiß?
+Welche Farbe hat der Bus in London?
+
+# ENT_CREATIVE
+Welche Bücher hat Thomas Mann geschrieben?
+Wie heißt das bekannteste Gemälde von Edvard Munch?
+Welche Sinfonie komponierte Beethoven als letzte?
+Welcher Film gewann 2020 den Oscar als bester Film?
+Wie heißt der erste Harry-Potter-Roman?
+Welches Theaterstück schrieb Goethe über einen Gelehrten, der einen Pakt mit dem Teufel schließt?
+Welche Lieder machten die Beatles berühmt?
+Wie heißt das berühmteste Werk von Franz Kafka?
+Welche Oper komponierte Mozart über einen Vogelfänger?
+Welche Serie war 2023 bei Netflix am erfolgreichsten?
+Wie heißt das bekannteste Bild von Caspar David Friedrich?
+Welches Lied ist die Nationalhymne von Deutschland?
+Welchen Roman schrieb Erich Maria Remarque über den Ersten Weltkrieg?
+Wie heißt der erste Film der Star-Wars-Reihe?
+Welches Album von Michael Jackson verkaufte sich am häufigsten?
+Welche Skulptur von Michelangelo steht in Florenz?
+Welche Märchen sammelten die Brüder Grimm?
+Wie heißt das Gedicht von Goethe über einen Vater, der mit seinem Kind reitet?
+Welches Videospiel hat Nintendo mit Mario berühmt gemacht?
+Welches Drama schrieb Friedrich Schiller über Wilhelm Tell?
+Welcher Song gewann den Eurovision Song Contest 2010?
+Wie heißt das berühmte Fresko in der Sixtinischen Kapelle?
+Welcher Krimi läuft sonntags in der ARD?
+Welches Buch schrieb Michael Ende über eine unendliche Geschichte?
+Welche Comics hat Walt Disney bekannt gemacht?
+Wie heißt der Roman von George Orwell über einen Überwachungsstaat?
+Welches Musical handelt von einer Katzenschar?
+Welche Filme hat Wim Wenders gedreht?
+Wie heißt das berühmteste Gemälde von Vincent van Gogh?
+Welches Kinderbuch schrieb Astrid Lindgren über ein Mädchen mit roten Zöpfen?
+Welches Werk von Bach wird oft zu Weihnachten aufgeführt?
+Welche Serie spielt im Berlin der Zwanzigerjahre?
+Welcher Podcast ist in Deutschland am beliebtesten?
+Welches Brettspiel kommt ursprünglich aus Deutschland und handelt von Siedlern?
+Welches Lied singt man an Silvester in Schottland?
+Wie heißt das Werk von Karl Marx über die Wirtschaft?
+Welche Fotografie zeigt die Erde vom Mond aus?
+Wie heißt der bekannteste Roman von Günter Grass?
+Welcher Film von Fritz Lang spielt in einer futuristischen Stadt?
+Welches Ballett von Tschaikowsky handelt von Schwänen?
+Welche Graphic Novel erzählt vom Holocaust mit Mäusen?
+Wie heißt die bekannteste Komposition von Antonio Vivaldi?
+Welches Gemälde hängt hinter Panzerglas im Louvre?
+Nenne mir ein Hörspiel für Kinder aus den Achtzigern.
+Welches Gedicht schrieb Rilke über einen Panther?
+
+# ENT_CURRENCY
+Welche Währung hat Japan?
+Mit welcher Währung bezahlt man in der Schweiz?
+Welche Währung wurde vor dem Euro in Deutschland verwendet?
+Welche Währung gilt in Großbritannien?
+Was ist die offizielle Währung der USA?
+Mit welchem Geld bezahlt man in Polen?
+Welche Währung hat Indien?
+Welche Kryptowährung ist die bekannteste?
+Welche Währung wurde in der DDR genutzt?
+Mit welcher Währung bezahlt man in Tschechien?
+Welche Währung hat Russland?
+Welche Währung verwendet man in Dänemark?
+Was war die Währung in Italien vor dem Euro?
+Mit welcher Währung bezahlt man in Brasilien?
+Welche Währung hat Südafrika?
+Welche Währung gilt in Schweden?
+Mit welchem Geld zahlt man in Thailand?
+Welche Währung hat Südkorea?
+Was ist die Währung von Mexiko?
+Welche Währung benutzt man in der Türkei?
+Welche Währung hatte Österreich vor 2002?
+Mit welcher Währung bezahlt man in Ungarn?
+Welche Währung hat Australien?
+Welche Währung gilt in Kroatien seit 2023?
+Was ist die Währung von Ägypten?
+Mit welcher Währung bezahlt man in Norwegen?
+Welche Währung hat Kanada?
+Welche Währung verwendet man in Montenegro, obwohl es nicht in der EU ist?
+Was war die Währung der Niederlande vor dem Euro?
+Welche Währung gilt in Vietnam?
+Welche Währung hat Argentinien?
+Welche Währung nutzt man in Island?
+Mit welcher Währung bezahlt man in Ecuador?
+Welche Währung hatte Frankreich früher?
+Welche Währung ist in Liechtenstein gültig?
+Welche Währung hat Israel?
+Mit welchem Geld zahlt man in Marokko?
+Was ist die Währung von Indonesien?
+Welche Währung gilt in Nigeria?
+Welche Währung wurde im Römischen Reich verwendet?
+Welche Währung hat Saudi-Arabien?
+Welche digitale Währung plant die Europäische Zentralbank?
+Wie heißt die Währung von Neuseeland?
+Welche Währung gilt in Bulgarien?
+Was ist die Leitwährung der Welt?
+
+# ENT_MEDICINE
+Welche Krankheit wird durch Zecken übertragen?
+Welches Medikament hilft gegen Kopfschmerzen?
+Welche Krankheit löste 2020 eine weltweite Pandemie aus?
+Welche Kinderkrankheit verursacht rote Flecken auf der Haut?
+Welches Medikament wurde von Alexander Fleming entdeckt?
+Welche Krankheit entsteht durch Vitamin-C-Mangel?
+Welche Impfung bekommen Babys als erstes?
+Welche Krankheit hat Stephen Hawking gehabt?
+Welches Mittel nimmt man gegen Sodbrennen?
+Welche Krankheit betrifft vor allem das Gedächtnis im Alter?
+Welche Krankheit wird von Mücken in den Tropen übertragen?
+Welches Hormon fehlt bei Diabetes Typ 1?
+Welche Krankheit nennt man auch Zuckerkrankheit?
+Welche Seuche tötete im Mittelalter ein Drittel der Europäer?
+Welches Schmerzmittel ist in Aspirin enthalten?
+Welche Krankheit wird durch das HI-Virus verursacht?
+Welche Allergie ist im Frühling am häufigsten?
+Welche Erkrankung der Atemwege ist chronisch und verursacht Atemnot?
+Welches Medikament senkt den Blutdruck?
+Welche Krankheit wird durch Rauchen am häufigsten verursacht?
+Welche Krankheit bekommen Seeleute bei Vitaminmangel?
+Welche psychische Erkrankung ist in Deutschland am häufigsten?
+Welche Impfung schützt vor Gebärmutterhalskrebs?
+Welches Mittel hilft bei Reisekrankheit?
+Welche Krankheit wurde 1980 als ausgerottet erklärt?
+Welche Krankheit betrifft die Gelenke und tritt im Alter auf?
+Welche Infektion bekommt man oft im Winter?
+Welche Krankheit verursacht Zittern und Bewegungsstörungen?
+Welches Medikament gibt man bei einer bakteriellen Infektion?
+Welche Krankheit hatte Beethoven an den Ohren?
+Welche Erkrankung entsteht durch zu viel Harnsäure?
+Welches Virus verursacht Windpocken?
+Welches Mittel wird bei einem allergischen Schock gespritzt?
+Welche Krankheit betrifft die Schilddrüse häufig?
+Welche Krankheit wird durch Tollwut-Viren übertragen?
+Welche Augenkrankheit trübt die Linse?
+Welche Krankheit tritt auf, wenn Knochen porös werden?
+Welche Hautkrankheit verursacht schuppige Stellen?
+Welche Krankheit kann man nach einem Hundebiss bekommen?
+Welches Medikament half Patienten mit Lepra?
+Welche Krankheit bekommt man durch verunreinigtes Wasser?
+Welches Medikament wird gegen Übelkeit bei Chemotherapie eingesetzt?
+Welche Krankheit ist bei Kindern mit Fieber und geschwollenen Wangen verbunden?
+Welche Krankheit nennt man im Volksmund Hexenschuss?
+Nenne eine Krankheit, die durch Bewegungsmangel begünstigt wird.
+
+# ENT_EVENT
+Welches Ereignis fand 1989 in Berlin statt?
+Welches Sportereignis findet alle vier Jahre statt und umfasst viele Sportarten?
+Welches Fest feiert man im Februar mit Kostümen in Köln?
+Welcher Krieg endete 1945?
+Welches Festival findet jedes Jahr in Wacken statt?
+Welches Ereignis wird am 3. Oktober in Deutschland gefeiert?
+Welche Messe findet jährlich in Frankfurt für Bücher statt?
+Welche Revolution begann 1789?
+Welches Musikfestival findet jeden Sommer am Nürburgring statt?
+Welches Ereignis führte 1986 zur Verseuchung von Teilen Europas?
+Welche Veranstaltung findet jedes Jahr im Februar in Berlin für Filme statt?
+Welches historische Ereignis begann mit dem Thesenanschlag 1517?
+Welcher Wettbewerb wird jedes Jahr im Mai europaweit im Fernsehen übertragen?
+Welches Fest feiern Juden im Herbst?
+Welches Ereignis erschütterte New York am 11. September 2001?
+Welches Spiel ist als das Wunder von Bern bekannt?
+Welche Konferenz fand 1945 in Potsdam statt?
+Welcher Gipfel trifft sich jedes Jahr im Januar in Davos?
+Welches Volksfest ist das größte in Stuttgart?
+Welche Schlacht beendete die Herrschaft von Napoleon?
+Welches Ereignis wird an Pfingsten gefeiert?
+Welche Messe für Computerspiele findet in Köln statt?
+Welches Rennen findet jedes Jahr in Monaco statt?
+Welche Naturkatastrophe traf 2004 Südostasien?
+Welches Ereignis feiert man am 4. Juli in den USA?
+Welches Turnier gewann Deutschland 2014 in Brasilien?
+Welches Ereignis brachte 1969 Menschen auf den Mond?
+Welcher Marathon ist der größte in Deutschland?
+Welche Krise erschütterte 2008 die Finanzmärkte?
+Welches Fest feiern Muslime am Ende des Ramadan?
+Welches Tennisturnier findet jedes Jahr in Wimbledon statt?
+Welche Ausstellung fand im Jahr 2000 in Hannover statt?
+Welches Ereignis war der Auslöser für den Ersten Weltkrieg?
+Welche Feier findet am 1. Mai in vielen Städten statt?
+Welches Konzert fand 1985 gleichzeitig in London und Philadelphia statt?
+Welche Flut traf 2002 Dresden?
+Welches Fest feiert man in Bayern im September und Oktober?
+Welche Spiele fanden 1972 in München statt?
+Welches Ereignis feiern Christen an Weihnachten?
+Welcher Streik legte 2023 den deutschen Bahnverkehr lahm?
+Welche Wahl findet in Deutschland alle vier Jahre statt?
+Welches Fest feiert man in Venedig mit Masken?
+Welches Ereignis ging als Reichspogromnacht in die Geschichte ein?
+Welcher Wettbewerb kürt jedes Jahr den besten Film in Cannes?
+Nenne ein großes Ereignis der Raumfahrt aus dem Jahr 1957.
+
+# ENT_FOOD
+Welches Gericht ist typisch für Wien?
+Welche Suppe isst man in Russland mit Roter Bete?
+Welches Getränk wird aus Hopfen und Malz gebraut?
+Welches Gericht besteht aus Reis und rohem Fisch?
+Welche Spezialität kommt aus Nürnberg und wird zu Weihnachten gegessen?
+Welches Getränk trinkt man in England zum Nachmittag?
+Welche Wurst ist typisch für Berlin?
+Welche Nudeln haben die Form von kleinen Ohren?
+Welches Gericht isst man traditionell zu Heiligabend in vielen Familien?
+Welcher Käse hat große Löcher?
+Welches Getränk enthält am meisten Koffein?
+Welche Süßspeise ist typisch für Dresden?
+Welches Brot isst man in Frankreich?
+Welches Gericht ist das Nationalgericht von Spanien?
+Welche Frucht wird für Guacamole verwendet?
+Welches Gericht wird mit Teig, Tomatensoße und Käse im Ofen gebacken?
+Welcher Wein kommt aus der Champagne?
+Welche Torte ist nach einem Mittelgebirge benannt?
+Welches Frühstück ist in Bayern typisch?
+Welche Beilage gehört zu einem Sauerbraten?
+Welches alkoholische Getränk ist typisch für Mexiko?
+Welches Gebäck isst man zum Martinstag?
+Welche Gewürze braucht man für Lebkuchen?
+Welcher Snack ist auf Jahrmärkten beliebt?
+Welches Getränk ist in der Türkei Nationalgetränk?
+Welche Speise isst man in Japan zum Neujahr?
+Welche Süßigkeit wurde in Lübeck berühmt?
+Welches Gericht wird mit Kartoffeln und Quark in Ostdeutschland gegessen?
+Welche Limonade ist in Deutschland am beliebtesten?
+Welches Fleisch wird für ein Wiener Schnitzel verwendet?
+Welches Gericht isst man in Indien mit Linsen?
+Welche Sauce gehört zu Spargel?
+Welches Gericht ist typisch für Schwaben?
+Welche Frucht wird in Bayern als Obstler gebrannt?
+Welche Kekse gehören zur Weihnachtszeit?
+Welches Getränk besteht aus Rum, Limette und Minze?
+Welcher Kuchen ist typisch für den Herbst?
+Welches Streetfood ist in Thailand verbreitet?
+Welches Brot ist typisch für Skandinavien?
+Welches Getränk trinkt man in Argentinien aus einem Kürbis?
+Welches Gericht gibt es in Hamburg mit Fisch im Brötchen?
+Welche Suppe isst man in Ungarn?
+Welches Gericht ist in Köln als Himmel und Erde bekannt?
+Welches vegane Fleischersatzprodukt wird aus Weizen hergestellt?
+Nenne ein typisches Gericht aus dem Elsass.
+
+# ENT_INSTRUMENT
+Welches Instrument spielte Jimi Hendrix?
+Welches Instrument hat 88 Tasten?
+Welche Instrumente gehören zu den Blechbläsern?
+Welches Instrument ist typisch für Schottland?
+Welches Instrument spielte Mozart als Kind?
+Welches Instrument wird mit einem Bogen gespielt und ist das größte Streichinstrument?
+Welche Instrumente spielt man in einer Blaskapelle?
+Welches Instrument ist typisch für die Volksmusik in den Alpen?
+Welches Instrument benutzt ein Schlagzeuger am meisten?
+Welches Instrument ist in Kirchen sehr verbreitet?
+Welche Instrumente gibt es in einer Rockband?
+Welches Instrument ist typisch für Flamenco-Musik?
+Welches Instrument hat Saiten und wird im Orchester gezupft?
+Welches Instrument stammt aus Australien?
+Welches Instrument spielte Louis Armstrong?
+Welches Holzblasinstrument lernen Kinder oft als erstes?
+Welche Instrumente gehören zum Streichquartett?
+Welches elektronische Instrument erfand Robert Moog?
+Welches Instrument klingt wie eine menschliche Stimme?
+Welches Instrument ist typisch für den Tango?
+Welches Instrument spielt man mit Schlägeln auf Metallplatten?
+Welches Instrument ist das Markenzeichen von Kenny G?
+Welches Instrument spielt der Pianist?
+Welches Instrument wird im Jazz oft gezupft und gibt den Bass?
+Welche Instrumente sind typisch für Reggae?
+Welches Instrument hat ein Trommelfell und wird in Afrika gespielt?
+Welches Instrument spielte Paul McCartney bei den Beatles?
+Welches Instrument wird in Indien mit vielen Saiten gespielt?
+Welches Instrument ist eine Mischung aus Klavier und Akkordeon?
+Welches Instrument benutzt man beim Karneval in Brasilien?
+Welches Instrument ist das kleinste Streichinstrument?
+Welche Instrumente haben ein Rohrblatt?
+Welches Instrument spielt man beim Shanty-Chor?
+Welches Instrument ist typisch für die Klezmer-Musik?
+Welches Instrument spielte Yo-Yo Ma?
+Welches Instrument klingt bei Hochzeiten in der Kirche?
+Welches Instrument hat Pedale und viele Saiten?
+Welches Instrument benutzt ein DJ?
+Welches Instrument wird in Japan mit 13 Saiten gespielt?
+Welches Instrument ist in Hawaii typisch?
+Welches Blechblasinstrument hat einen Zug?
+Welches Instrument spielte Chopin?
+Welches Instrument gibt in einem Orchester den Ton zum Stimmen an?
+Welches Instrument hat Bob Dylan berühmt gemacht?
+Nenne ein Instrument, das man mit dem Mund und den Händen spielt.
+
+# ENT_LANG
+Welche Sprache spricht man in Brasilien?
+Welche Sprachen sind in der Schweiz Amtssprachen?
+Welche Sprache wird in Österreich gesprochen?
+Welche Sprache hat die meisten Muttersprachler?
+Welche Sprache sprechen die Sorben in der Lausitz?
+Welche Sprache spricht man in Quebec?
+Welche Programmiersprache wird für Webseiten am häufigsten verwendet?
+Welche Sprachen spricht man in Belgien?
+Welche Sprache wurde im antiken Rom gesprochen?
+Welcher Dialekt wird in Köln gesprochen?
+Welche Sprache ist die Amtssprache in Israel?
+Welche Sprache wird in Argentinien gesprochen?
+Welche Sprache sprechen die meisten Menschen in Indien?
+Welche Sprache wird in Luxemburg neben Deutsch und Französisch gesprochen?
+Welche Sprache ist mit dem Finnischen verwandt?
+Welche Sprache sprechen die Basken?
+Welche künstliche Sprache erfand Ludwik Zamenhof?
+Welche Sprache spricht man in Ägypten?
+Welche Sprache sprechen die Menschen auf Grönland?
+Welche Sprache spricht man in Südtirol außer Italienisch?
+Welche Sprache war die Sprache der Wikinger?
+Welche Sprache spricht man im Iran?
+Welche Sprache wird in Nordfriesland gesprochen?
+Welche Sprache spricht Yoda in Star Wars eigentlich?
+Welche Sprache lernen deutsche Schüler am häufigsten als erste Fremdsprache?
+Welche Sprache ist die Amtssprache in Kenia?
+Welche Sprache spricht man in Mexiko?
+Welche Sprache wurde von J. R. R. Tolkien für die Elben erfunden?
+Welche Sprache spricht man in Wales neben Englisch?
+Welche Sprache wird in Bayern als Dialekt gesprochen?
+Welche Sprache verwenden Gehörlose in Deutschland?
+Welche Sprache spricht man auf den Philippinen?
+Welche Sprache ist die Amtssprache in Angola?
+Welche Sprachen gibt es in Spanien?
+Welche Sprache wird in Pakistan gesprochen?
+Welche Sprache war die Sprache der Gelehrten im Mittelalter?
+Welche Programmiersprache wurde von Guido van Rossum entwickelt?
+Welche Sprache spricht man in Moldawien?
+Welche Sprache wird in Südafrika neben Englisch häufig gesprochen?
+Welche Sprache sprechen die Klingonen?
+Welche Sprache verwendet man im Vatikan offiziell?
+Welche Sprache spricht man in Taiwan?
+Welche Sprache sprechen die Menschen in Siebenbürgen teilweise?
+Welche Sprache ist die Amtssprache der Elfenbeinküste?
+Nenne eine Sprache, die von rechts nach links geschrieben wird.
+
+# ENT_LETTER
+Welcher Buchstabe kommt im Deutschen am häufigsten vor?
+Welcher Buchstabe ist der letzte im griechischen Alphabet?
+Welche Buchstaben gibt es nur im deutschen Alphabet?
+Mit welchem Buchstaben beginnt das kyrillische Alphabet?
+Welcher Buchstabe steht auf dem Autokennzeichen für Deutschland?
+Welche Buchstaben sind Vokale?
+Welcher Buchstabe wird beim Scrabble am höchsten bewertet?
+Welcher Buchstabe fehlt im italienischen Alphabet?
+Welcher Buchstabe ist das Zeichen für den Schwefel im Periodensystem?
+Welche Buchstaben gibt es im hebräischen Alphabet?
+Welcher Buchstabe steht in der Mitte des Alphabets?
+Welcher Buchstabe wird im Funkalphabet mit Alfa bezeichnet?
+Welcher Buchstabe steht für den Mittelwert in der Statistik?
+Welcher griechische Buchstabe steht für die Kreiszahl?
+Welche Buchstaben stehen auf der Tastatur in der obersten Reihe links?
+Welcher Buchstabe wurde zuletzt in das deutsche Alphabet aufgenommen?
+Welcher Buchstabe kommt im Englischen am seltensten vor?
+Welcher Buchstabe ist auf dem Logo von McDonald's?
+Welche Buchstaben werden im Spanischen mit einer Tilde geschrieben?
+Welcher Buchstabe steht in Formeln für die Lichtgeschwindigkeit?
+Welche Buchstaben gibt es im dänischen Alphabet zusätzlich?
+Welcher Buchstabe steht für Sauerstoff im Periodensystem?
+Welcher Buchstabe ist der erste im arabischen Alphabet?
+Welcher Buchstabe steht auf Kennzeichen von Fahrzeugen aus Berlin?
+Welche Buchstaben verwendet man in römischen Zahlen?
+Welcher Buchstabe hat im Morsealphabet nur einen Punkt?
+Welcher Buchstabe wird im Deutschen als Eszett bezeichnet?
+Welcher Buchstabe ist der Anfangsbuchstabe von Zorro, den er mit dem Degen zeichnet?
+Welcher Buchstabe steht in Großbritannien auf dem Schild für Fahrschüler?
+Welcher Buchstabe steht für das Elektron in der Physik?
+Welcher Buchstabe ist das Kennzeichen für Fahrschulautos in der Schweiz?
+Welcher griechische Buchstabe sieht aus wie ein Dreieck?
+Welcher Buchstabe wird im Türkischen ohne Punkt geschrieben?
+Welche Buchstaben gibt es im isländischen Alphabet, die es sonst nicht gibt?
+Welcher Buchstabe steht auf dem Kostüm von Superman?
+Welcher Buchstabe bezeichnet in Noten die Note La?
+Welcher Buchstabe ist das Symbol für Wasserstoff?
+Welcher Buchstabe steht in der Notenschrift für den Ton zwischen A und C?
+Welcher Buchstabe ist im Alphabet direkt vor dem Q?
+Welcher einzelne Buchstabe ist der Name einer bekannten Programmiersprache?
+Mit welchem Buchstaben beginnt das Haus Slytherin?
+Welcher Buchstabe kommt in fast keinem deutschen Wort vor?
+Welcher Buchstabe steht in der Mathematik für die imaginäre Einheit?
+Welcher Buchstabe ist der dritte im Alphabet?
+Nenne den Buchstaben, mit dem Österreich auf Kennzeichen abgekürzt wird.

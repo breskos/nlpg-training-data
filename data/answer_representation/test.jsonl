@@ -1,0 +1,187 @@
+{"id": "answer_representation-test-00001", "question": "Wie sagt man zu .com?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00002", "question": "Was ist die Definition von Weltschmerz?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00003", "question": "Wie erklärt man Frauenparkplätze?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00004", "question": "Was ist Absinthe?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00005", "question": "Wie beschreibt man Tee?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00006", "question": "Wie verhält sich jemand der Alzheimer hat?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00007", "question": "Was ist der Grund für Konrad Zuses Tod?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00008", "question": "Welche Farbe hat einen hohen Rotanteil?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00009", "question": "Wie sieht die Farbe aus, die das Meer hat?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00010", "question": "Welche Kunstwerke malte Michelangelo?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00011", "question": "Wie heißt das Geld mit dem man in China bezahlt?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00012", "question": "Welche Krankheiten gibt es in Europa?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00013", "question": "Was für eine Versammlung findet im Januar in Dresden statt?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00014", "question": "Welche Instrumente wurden schon in der Antike gespielt?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00015", "question": "Welche Redensart wird in Südafrika gesprochen?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00016", "question": "Welcher Buchstabe ist der älteste in der deutschen Sprache?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00017", "question": "Welche Schriftzeichen gibt in der chinesischen Sprache?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00018", "question": "Wofür hielten die Inker und Maya die Konquistadore?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00019", "question": "Was ist die Hauptzutat von Joghurt?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00020", "question": "Was ist das keltische Symbol des Lebens?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00021", "question": "Mit welchem Verfahren kann man Alkohol brennen?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00022", "question": "Was ist die englische Übersetzung von Kunde?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00023", "question": "Welche Firma baute die ersten Computer?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00024", "question": "Welche Unternehmen haben sich direkt nach der Wende in Deutschland gegründet?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00025", "question": "Wer regierte die USA im Jahre 1964?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00026", "question": "Welche Person ist aktuell Präsident von Russland?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00027", "question": "Welchen akademischen Grad hat Nelson Mandela?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00028", "question": "Welche Titel gewann Wladimir Klitschko?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00029", "question": "Wer war Michelangelo?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00030", "question": "Wer ist Bill Gates?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00031", "question": "Was ist die Hauptstadt von Deutschland?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00032", "question": "Welcher Platz ist bekannt für das Brandenburger Tor?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00033", "question": "Welches Land hat die meisten Einwohner?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00034", "question": "Welche Länder haben die Farbe blau in der Flagge?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00035", "question": "Wo werden Silicium Chips hergestellt?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00036", "question": "Welche Telefonnummer hat die HTW Dresden?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00037", "question": "Was ist die Kennung vom Berliner Flughafen?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00038", "question": "Wieviel Liter Bier trinkt jeder Deutsche jährlich?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00039", "question": "Wann wurde Konrad Zuse geboren?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00040", "question": "Wie groß ist die Entfernung zwischen Erde und Mars?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00041", "question": "Was ist die Entfernung von hier zum Mond?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00042", "question": "Wieviel kostete das erste Auto von Henry Ford?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00043", "question": "Welchen Platz macht Deutschland bei den Exporten?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00044", "question": "Welchen Rang erreichte Lena Gößling im Jahre 2014?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00045", "question": "Wieviel Leute leben in Japan?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00046", "question": "Wie lang braucht das Blut bis es durch den Kreislauf ist?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00047", "question": "Wie alt ist Konrad Zuse geworden?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00048", "question": "Welcher Anteil der deutschen Lehrer ist unter 30 Jahre?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00049", "question": "Welche Prozentzahl erreichte die CDU bei der Wahl 2014?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00050", "question": "Wie schnell ist ein durchschnittliches Auto?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00051", "question": "Wie schnell darf man in deutschen Ortschaften maximal fahren?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00052", "question": "Wie heiß kann ein Vulcan werden?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00053", "question": "Wie groß ist Deutschland?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00054", "question": "Welche Ausdehnung hat die Ostsee?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00055", "question": "Wieviel wiegt eine Qualle im Durchschnitt?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00056", "question": "Was sind Tretminen der Armee?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00057", "question": "Wie definiert sich ein Haus?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00058", "question": "Was ist ein Herrenhaus?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00059", "question": "Wie geht Sex?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00060", "question": "Wie verhält sich ein krankes Kind?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00061", "question": "Was sind die Gründe für Nervosität?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00062", "question": "Wer ist Vivian Schmitt?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00063", "question": "Wer ist Jan Böhmermann?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00064", "question": "Was ist die Definition von Gerechtigkeit?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00065", "question": "Definiere den Begriff Roboter?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00066", "question": "Wie schmeckt Pizza?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00067", "question": "Wie gelangt man auf das Dach eines Hauses wenn es keine Feuerleiter gibt?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00068", "question": "Wie definiert man Geisteskrankheit?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00069", "question": "Wie entstehen Krebszellen im Körper?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00070", "question": "Wer ist Hans Zimmer?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00071", "question": "Was ist ein Herzinfarkt?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00072", "question": "Wie sieht ein verrosteter Nagel aus?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00073", "question": "Wofür stehen die Olympischen Ringe?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00074", "question": "Wie funktioniert ein Heizungsthermostat?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00075", "question": "Wie isst man Weißwürste?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00076", "question": "Wie erzeugt man einen Ton auf einem Saxophon?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00077", "question": "Wie kommt es, dass die Eisenbahn Vorrang hat?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00078", "question": "Wie definiert man dunkle Materie?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00079", "question": "Wie entfache ich ein Feuer?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00080", "question": "Wie werde ich betrunken?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00081", "question": "Worin hat eine BLume ihren Ursprung?", "label": "PARAGRAPH", "source": "2015"}
+{"id": "answer_representation-test-00082", "question": "Welche Vögel leben in Europa?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00083", "question": "Was für welche Funktionen haben die Gehirnareale?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00084", "question": "Wie heißen die Transmitter im Gehirn?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00085", "question": "Welches sind die einflussreichsten Währungen auf der Welt?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00086", "question": "Was sind die Events die 2015 in Dresden stattfinden?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00087", "question": "Gibt es eine Liste der Sprachen die in Aftrika gesprochen werden?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00088", "question": "Welche Personen wurden in Freimaurer-Logen gewählt?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00089", "question": "Was sind die wichtigsten Bestandteile eines Autos?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00090", "question": "Welche Bücher hat Hermann Hesse geschrieben?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00091", "question": "Welche Personen haben am Hofe von August dem Starken gedient?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00092", "question": "Welche Personen haben 2013 beim Eurovision Song Contest gewonnen?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00093", "question": "Welche Aufgabe hatte ein Sklave im Römischen Reich?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00094", "question": "Welches Auto ist das schnellste auf der Welt?", "label": "FACT", "source": "2015"}
+{"id": "answer_representation-test-00095", "question": "Welche Länder haben ein hohes BIP?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00096", "question": "Welche Finanzierungsmethoden hat ein junges Startup?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00097", "question": "Welche Getränke stellt die Coca Cola Company her?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00098", "question": "Welche Gerichte sind typisch italienisch?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00099", "question": "Welche Prozessoren sind im Heimcomputer verbaut?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00100", "question": "Was für Zutaten sind im Pin Colada enthalten?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00101", "question": "Welche Instrumente spielen im einen typischen Orchester?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00102", "question": "Welche Sprachen werden in Nordeuropa gesprochen?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00103", "question": "Welche Farben sind im Logo von IBM enthalten?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00104", "question": "Was für Berufe übt Mark Benecke aus?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00105", "question": "Welche Präsidenten der Vereinigten Staaten von Amerika sind schwarz?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00106", "question": "Welche Medikamente kommen bei Kopfschmerzen in Frage?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00107", "question": "Welche Tiere leben im Amazonas?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00108", "question": "Welche Länder gibt es in Asien?", "label": "LIST", "source": "2015"}
+{"id": "answer_representation-test-00109", "question": "Wie viele Einwohner hat Leipzig?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00110", "question": "Wer war der erste Mensch im Weltall?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00111", "question": "Wann wurde Wikipedia gegründet?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00112", "question": "Wann beginnt der Sommer astronomisch?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00113", "question": "Wer komponierte \"Die Zauberflöte\"?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00114", "question": "Wer hat die Firma Apple gegründet?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00115", "question": "Welche Religion ist in Thailand vorherrschend?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00116", "question": "Wann starb Albert Einstein?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00117", "question": "Wer erfand die Glühbirne?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00118", "question": "In welchem Jahr endete der Zweite Weltkrieg in Europa?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00119", "question": "Welcher Verein spielt in der Allianz Arena?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00120", "question": "Welches Element hat die Ordnungszahl 1?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00121", "question": "Wann wurde das Grundgesetz unterzeichnet?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00122", "question": "Wer hat die Relativitätstheorie entwickelt?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00123", "question": "Welcher See ist der größte in Deutschland?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00124", "question": "Welcher Monat hat 28 Tage?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00125", "question": "Wie lautet der Vorname von Einstein?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00126", "question": "Wie heißt die Währung von Japan?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00127", "question": "Wann ist Heiligabend?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00128", "question": "Wie hoch ist der Berliner Fernsehturm?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00129", "question": "Wie heißt der Hund von Tim und Struppi?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00130", "question": "Wer war Bundeskanzler während der Wiedervereinigung?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00131", "question": "Wie viele Planeten hat das Sonnensystem?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00132", "question": "Wer hat die erste Mondlandung kommentiert?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00133", "question": "Wie viel kostet eine Maß auf dem Oktoberfest 2024?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00134", "question": "Welche Nummer hatte Michael Jordan bei den Chicago Bulls?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00135", "question": "Wie viele Sekunden hat ein Tag?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00136", "question": "Wie heißt der Kanzlerkandidat der CDU 2025?", "label": "FACT", "source": "2026"}
+{"id": "answer_representation-test-00137", "question": "Welche Länder grenzen an Deutschland?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00138", "question": "Welche Planeten gibt es im Sonnensystem?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00139", "question": "Welche Hunderassen sind für Familien geeignet?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00140", "question": "Welche Gemüsesorten kann man im Winter ernten?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00141", "question": "Welche Städte haben mehr als eine Million Einwohner in Deutschland?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00142", "question": "Welche Länder gehören zur NATO?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00143", "question": "Was braucht man zum Camping?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00144", "question": "Welche Edelgase gibt es?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00145", "question": "Welche Gewürze gehören in ein Curry?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00146", "question": "Welche Rechte haben Mieter in Deutschland?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00147", "question": "Was sind die Vorteile von Elektroautos?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00148", "question": "Welche Tiere leben im Regenwald?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00149", "question": "Welche Pflanzen sind giftig für Hunde?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00150", "question": "Welche Lebensmittel enthalten viel Eisen?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00151", "question": "Was sind typische Fehler beim Bewerbungsgespräch?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00152", "question": "Welche Wüsten gibt es auf der Erde?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00153", "question": "Welche Säugetiere leben im Meer?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00154", "question": "Welche Brettspiele eignen sich für zwei Personen?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00155", "question": "Welche Folgen hat der Klimawandel?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00156", "question": "Welche Bücher sollte man gelesen haben?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00157", "question": "Welche Kleidungsstücke braucht man für eine Skireise?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00158", "question": "Welche Weltmeister in der Formel 1 kommen aus Deutschland?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00159", "question": "Welche Vogelarten kann man im Garten beobachten?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00160", "question": "Welche Lieder hat Herbert Grönemeyer geschrieben?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00161", "question": "Welche Obstsorten wachsen in Deutschland?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00162", "question": "Welche Ministerien gibt es in der Bundesregierung?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00163", "question": "Welche Bäume wachsen im Schwarzwald?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00164", "question": "Nenne mir alle Bundespräsidenten seit 1949.", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00165", "question": "Zähl die Zutaten für ein Wiener Schnitzel auf.", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00166", "question": "Gib mir eine Übersicht über die Zeitzonen in den USA.", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00167", "question": "Welche Tiere sind Säugetiere, obwohl sie Eier legen?", "label": "LIST", "source": "2026"}
+{"id": "answer_representation-test-00168", "question": "Was ist der Unterschied zwischen Wetter und Klima?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00169", "question": "Was ist Künstliche Intelligenz?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00170", "question": "Wer war Konrad Adenauer?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00171", "question": "Wie entsteht Krebs?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00172", "question": "Was ist Quantenphysik?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00173", "question": "Wie verläuft eine Schwangerschaft?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00174", "question": "Warum sterben Bienen?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00175", "question": "Wie funktioniert ein Flugzeug?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00176", "question": "Wie kann man eine Panikattacke beschreiben?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00177", "question": "Was ist Stoizismus?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00178", "question": "Was ist Jazz?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00179", "question": "Wie verdaut der Mensch Nahrung?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00180", "question": "Was ist der Unterschied zwischen Viren und Bakterien?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00181", "question": "Wer war Marie Curie?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00182", "question": "Wie lernt ein Kind sprechen?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00183", "question": "Warum fliegen Zugvögel nach Süden?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00184", "question": "Was war der Holocaust?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00185", "question": "Wie entstehen Polarlichter?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00186", "question": "Wie funktioniert Bluetooth?", "label": "PARAGRAPH", "source": "2026"}
+{"id": "answer_representation-test-00187", "question": "Was ist eine Midlife-Crisis?", "label": "PARAGRAPH", "source": "2026"}
